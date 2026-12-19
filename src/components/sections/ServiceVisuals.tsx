@@ -45,7 +45,7 @@ export const BusinessAutomationVisual: React.FC<{ isHovered?: boolean }> = ({ is
 
 /* 2. Process Automation: Approval queue with instant automated stamp */
 export const ProcessAutomationVisual: React.FC<{ isHovered?: boolean }> = ({ isHovered }) => (
-  <div className="relative w-full h-24 flex items-center justify-between px-4 overflow-hidden rounded-xl bg-cyan-500/5 dark:bg-cyan-500/10 border border-cyan-500/20 my-3 font-mono text-[11px]">
+  <div className="relative w-full h-28 flex items-center justify-between px-4 overflow-hidden rounded-xl bg-cyan-500/5 dark:bg-cyan-500/10 border border-cyan-500/20 my-3 font-mono text-[11px]">
     <div className="space-y-1.5 w-full">
       <div className="flex items-center justify-between text-muted-foreground">
         <span>INBOUND_TASK</span>
@@ -70,7 +70,7 @@ export const ProcessAutomationVisual: React.FC<{ isHovered?: boolean }> = ({ isH
 
 /* 3. Digital Transformation: Cloud migration beam */
 export const DigitalTransformationVisual: React.FC<{ isHovered?: boolean }> = ({ isHovered }) => (
-  <div className="relative w-full h-24 flex items-center justify-center overflow-hidden rounded-xl bg-violet-500/5 dark:bg-violet-500/10 border border-violet-500/20 my-3">
+  <div className="relative w-full h-28 flex items-center justify-center overflow-hidden rounded-xl bg-violet-500/5 dark:bg-violet-500/10 border border-violet-500/20 my-3">
     <div className="flex items-center gap-3">
       <div className="px-2.5 py-1.5 rounded-lg bg-slate-200/80 dark:bg-slate-800 border border-slate-300 dark:border-white/10 text-[10px] font-mono text-muted-foreground">
         Legacy Data
@@ -134,7 +134,7 @@ export const AIToolsVisual: React.FC<{ isHovered?: boolean }> = ({ isHovered }) 
 
 /* 6. Software Implementation: Precision deployment dial */
 export const SoftwareImplementationVisual: React.FC<{ isHovered?: boolean }> = ({ isHovered }) => (
-  <div className="relative w-full h-24 flex items-center justify-around px-4 overflow-hidden rounded-xl bg-emerald-500/5 dark:bg-emerald-500/10 border border-emerald-500/20 my-3 font-mono">
+  <div className="relative w-full h-28 flex items-center justify-around px-4 overflow-hidden rounded-xl bg-emerald-500/5 dark:bg-emerald-500/10 border border-emerald-500/20 my-3 font-mono">
     <div className="text-center">
       <div className="text-[10px] text-muted-foreground uppercase">Configuration</div>
       <div className="text-sm font-bold text-emerald-600 dark:text-emerald-400">Verified</div>
@@ -154,7 +154,7 @@ export const SoftwareImplementationVisual: React.FC<{ isHovered?: boolean }> = (
 
 /* 7. Software Migration: Zero data loss pipeline */
 export const SoftwareMigrationVisual: React.FC<{ isHovered?: boolean }> = ({ isHovered }) => (
-  <div className="relative w-full h-24 flex items-center justify-between px-4 overflow-hidden rounded-xl bg-indigo-500/5 dark:bg-indigo-500/10 border border-indigo-500/20 my-3 font-mono text-[10px]">
+  <div className="relative w-full h-28 flex items-center justify-between px-4 overflow-hidden rounded-xl bg-indigo-500/5 dark:bg-indigo-500/10 border border-indigo-500/20 my-3 font-mono text-[10px]">
     <div className="p-2 rounded bg-slate-200/80 dark:bg-slate-800 text-center">
       <div className="text-muted-foreground">Source DB</div>
       <div className="font-semibold text-foreground">100k Rows</div>
@@ -172,7 +172,7 @@ export const SoftwareMigrationVisual: React.FC<{ isHovered?: boolean }> = ({ isH
 
 /* 8. Software Training: Interactive team mastery badge */
 export const SoftwareTrainingVisual: React.FC<{ isHovered?: boolean }> = ({ isHovered }) => (
-  <div className="relative w-full h-24 flex items-center justify-around px-3 overflow-hidden rounded-xl bg-amber-500/5 dark:bg-amber-500/10 border border-amber-500/20 my-3 font-mono text-[11px]">
+  <div className="relative w-full h-28 flex items-center justify-around px-3 overflow-hidden rounded-xl bg-amber-500/5 dark:bg-amber-500/10 border border-amber-500/20 my-3 font-mono text-[11px]">
     <div className="flex items-center gap-2">
       <div className="w-8 h-8 rounded-full bg-amber-500/20 border border-amber-500/40 text-amber-600 dark:text-amber-400 flex items-center justify-center font-bold">
         99%
@@ -187,7 +187,7 @@ export const SoftwareTrainingVisual: React.FC<{ isHovered?: boolean }> = ({ isHo
 
 /* 9. Software Support: 24/7 heartbeat ECG graph */
 export const SoftwareSupportVisual: React.FC<{ isHovered?: boolean }> = ({ isHovered }) => (
-  <div className="relative w-full h-24 flex items-center justify-center overflow-hidden rounded-xl bg-slate-900 border border-slate-800 my-3 px-3">
+  <div className="relative w-full h-28 flex items-center justify-center overflow-hidden rounded-xl bg-slate-900 border border-slate-800 my-3 px-3">
     <svg className="w-full h-12" viewBox="0 0 240 48" fill="none">
       <path
         d="M 0 24 L 60 24 L 75 10 L 90 38 L 105 20 L 120 28 L 135 24 L 240 24"

@@ -43,7 +43,7 @@ const stats: StatItem[] = [
   },
   {
     id: "stat-4",
-    value: 13,
+    value: 16,
     suffix: "+",
     label: "Core Integrations",
     sublabel: "Enterprise CRM, ERP & HR systems",

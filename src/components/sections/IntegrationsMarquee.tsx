@@ -12,6 +12,9 @@ import wazzup24Icon from "@/assets/wazzup24.png";
 import chatAppIcon from "@/assets/chatApp.png";
 import buildscaleIcon from "@/assets/BuildScalehd.png";
 import merciGlobalErpIcon from "@/assets/mercariGlobalerphd.png";
+import bonvoiceIcon from "@/assets/bonvoice.png";
+import nofeckIcon from "@/assets/nofeck.png";
+import twirlIcon from "@/assets/twirl-logo-nav.png";
 import { ArrowUpRight, Cpu } from "lucide-react";
 
 interface IntegrationItem {
@@ -43,6 +46,13 @@ const integrations: IntegrationItem[] = [
     description: "Complete GST billing, trade inventory & enterprise accounting",
     icon: margIcon,
     link: "https://margcompusoft.com/",
+  },
+  {
+    title: "Twirl ERP",
+    category: "Enterprise ERP",
+    description: "Unified platform for CRM, projects, HR, inventory, and accounting",
+    icon: twirlIcon,
+    link: "https://twirlerp.com/",
   },
   {
     title: "HrOne",
@@ -87,11 +97,25 @@ const integrations: IntegrationItem[] = [
     link: "https://myoperator.com/",
   },
   {
-    title: "Task Tracker Suite",
+    title: "Bonvoice",
+    category: "Cloud Telephony",
+    description: "Cloud calling, IVR, and omnichannel customer communications",
+    icon: bonvoiceIcon,
+    link: "https://bonvoice.com/",
+  },
+  {
+    title: "Nofeck WABA",
+    category: "WhatsApp Business API",
+    description: "WhatsApp campaigns, chatbots, and CRM integration",
+    icon: nofeckIcon,
+    link: "https://www.nofeck.in/whatsapp/",
+  },
+  {
+    title: "Tracker Suite",
     category: "Productivity",
     description: "Enterprise task governance, deadline alerts & team performance",
     icon: taskTrackerSuiteIcon,
-    link: "https://tasktracker.in/",
+    link: "https://www.trackersuite.io/",
   },
   {
     title: "Merci Global ERP",
@@ -116,9 +140,15 @@ const integrations: IntegrationItem[] = [
   },
 ];
 
+const IntegrationIcon = ({ icon }: Pick<IntegrationItem, "icon">) => (
+  <div className="w-12 h-12 rounded-xl p-1 bg-slate-100 dark:bg-white/5 border border-slate-200 dark:border-white/10 flex items-center justify-center shrink-0 group-hover:scale-105 transition-transform shadow-sm">
+    <img src={icon} alt="" className="w-10 h-10 object-contain rounded-lg" loading="lazy" />
+  </div>
+);
+
 export const IntegrationsMarquee: React.FC = () => {
-  const row1 = integrations.slice(0, 7);
-  const row2 = integrations.slice(7);
+  const row1 = integrations.slice(0, 8);
+  const row2 = integrations.slice(8);
 
   return (
     <section id="integrations" className="py-20 lg:py-28 relative overflow-hidden section-alt border-b border-slate-200 dark:border-white/10">
@@ -154,14 +184,7 @@ export const IntegrationsMarquee: React.FC = () => {
               rel="noopener noreferrer"
               className="flex items-center gap-4 w-72 sm:w-80 p-4 rounded-2xl glass-card border border-slate-200 dark:border-white/10 hover:border-indigo-500/50 hover:shadow-glow transition-all duration-300 group shrink-0"
             >
-              <div className="w-12 h-12 rounded-xl p-1 bg-slate-100 dark:bg-white/5 border border-slate-200 dark:border-white/10 flex items-center justify-center shrink-0 group-hover:scale-105 transition-transform shadow-sm">
-                <img
-                  src={item.icon}
-                  alt={item.title}
-                  className="w-10 h-10 object-contain rounded-lg"
-                  loading="lazy"
-                />
-              </div>
+              <IntegrationIcon icon={item.icon} />
               <div className="flex-1 min-w-0">
                 <div className="flex items-center justify-between">
                   <span className="text-sm font-semibold font-heading text-foreground group-hover:text-indigo-600 dark:group-hover:text-indigo-400 transition-colors truncate">
@@ -190,14 +213,7 @@ export const IntegrationsMarquee: React.FC = () => {
               rel="noopener noreferrer"
               className="flex items-center gap-4 w-72 sm:w-80 p-4 rounded-2xl glass-card border border-slate-200 dark:border-white/10 hover:border-cyan-500/50 hover:shadow-glow transition-all duration-300 group shrink-0"
             >
-              <div className="w-12 h-12 rounded-xl p-1 bg-slate-100 dark:bg-white/5 border border-slate-200 dark:border-white/10 flex items-center justify-center shrink-0 group-hover:scale-105 transition-transform shadow-sm">
-                <img
-                  src={item.icon}
-                  alt={item.title}
-                  className="w-10 h-10 object-contain rounded-lg"
-                  loading="lazy"
-                />
-              </div>
+              <IntegrationIcon icon={item.icon} />
               <div className="flex-1 min-w-0">
                 <div className="flex items-center justify-between">
                   <span className="text-sm font-semibold font-heading text-foreground group-hover:text-cyan-600 dark:group-hover:text-cyan-400 transition-colors truncate">

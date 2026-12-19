@@ -58,19 +58,19 @@ export const Services: React.FC<ServicesProps> = ({ onSelectService }) => {
             <span className="text-gradient-indigo">End-to-End Business Automation</span>
           </h2>
           <p className="text-base sm:text-lg text-muted-foreground mt-4 leading-relaxed">
-            From architecture discovery to autonomous AI agents and 24/7 continuous support, explore our 9 core disciplines structured in an intelligent bento ecosystem.
+            From architecture discovery to autonomous AI agents and 24/7 continuous support, explore our 9 core disciplines for end-to-end business automation.
           </p>
         </div>
 
-        {/* Bento Grid with CardGroup Sibling Hover-Dim */}
-        <CardGroup className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 gap-6">
-          {/* Tile 1: Business Automation (Flagship Large Tile - 2 cols on lg) */}
+        {/* Service grid */}
+        <CardGroup className="grid grid-cols-1 md:grid-cols-2 auto-rows-fr gap-6">
+          {/* Tile 1: Business Automation */}
           <Card
             id="srv-1"
             variant="bento"
             borderBeam
             glowColor="indigo"
-            className="md:col-span-2 lg:col-span-2 p-6 sm:p-8 flex flex-col justify-between"
+            className="min-w-0 p-6 sm:p-8"
             onMouseEnter={() => setHoveredCard("srv-1")}
             onMouseLeave={() => setHoveredCard(null)}
           >
@@ -104,7 +104,7 @@ export const Services: React.FC<ServicesProps> = ({ onSelectService }) => {
               </div>
             </div>
 
-            <div className="pt-4 border-t border-slate-100 dark:border-white/10 flex items-center justify-between">
+            <div className="mt-auto pt-4 border-t border-slate-100 dark:border-white/10 flex flex-wrap items-center justify-between gap-3">
               <div className="flex flex-wrap gap-1.5">
                 {["Multi-App Sync", "Event Triggers", "Zero Latency"].map((c) => (
                   <span key={c} className="text-[11px] font-mono px-2 py-0.5 rounded bg-slate-100 dark:bg-white/5 text-slate-700 dark:text-muted-foreground border border-slate-200 dark:border-white/5">
@@ -123,13 +123,13 @@ export const Services: React.FC<ServicesProps> = ({ onSelectService }) => {
             </div>
           </Card>
 
-          {/* Tile 2: AI Tools Integration (Tall / High-Priority - 2 rows on xl) */}
+          {/* Tile 2: AI Tools Integration */}
           <Card
             id="srv-2"
             variant="bento"
             borderBeam
             glowColor="violet"
-            className="md:col-span-1 lg:col-span-1 xl:col-span-2 p-6 sm:p-8 flex flex-col justify-between"
+            className="min-w-0 p-6 sm:p-8"
             onMouseEnter={() => setHoveredCard("srv-2")}
             onMouseLeave={() => setHoveredCard(null)}
           >
@@ -163,7 +163,7 @@ export const Services: React.FC<ServicesProps> = ({ onSelectService }) => {
               </div>
             </div>
 
-            <div className="pt-4 border-t border-slate-100 dark:border-white/10 flex items-center justify-between">
+            <div className="mt-auto pt-4 border-t border-slate-100 dark:border-white/10 flex flex-wrap items-center justify-between gap-3">
               <div className="flex flex-wrap gap-1.5">
                 {["LLM Agents", "Vector Search", "Smart Routing"].map((c) => (
                   <span key={c} className="text-[11px] font-mono px-2 py-0.5 rounded bg-slate-100 dark:bg-white/5 text-slate-700 dark:text-muted-foreground border border-slate-200 dark:border-white/5">
@@ -182,36 +182,36 @@ export const Services: React.FC<ServicesProps> = ({ onSelectService }) => {
             </div>
           </Card>
 
-          {/* Tile 3: Custom Software Development (Wide - 2 cols on lg) */}
+          {/* Tile 3: Custom Software Development */}
           <Card
             id="srv-3"
             variant="bento"
             borderBeam
             glowColor="cyan"
-            className="md:col-span-2 lg:col-span-2 p-6 sm:p-7 flex flex-col justify-between"
+            className="min-w-0 p-6 sm:p-8"
             onMouseEnter={() => setHoveredCard("srv-3")}
             onMouseLeave={() => setHoveredCard(null)}
           >
             <div>
-              <div className="flex items-center justify-between mb-3">
-                <div className="w-10 h-10 rounded-xl bg-cyan-500/10 border border-cyan-500/20 text-cyan-600 dark:text-cyan-400 flex items-center justify-center">
-                  <Code2 className="w-5 h-5" />
+              <div className="flex items-center justify-between gap-3 mb-4">
+                <div className="w-12 h-12 shrink-0 rounded-xl bg-cyan-500/10 border border-cyan-500/20 text-cyan-600 dark:text-cyan-400 flex items-center justify-center">
+                  <Code2 className="w-6 h-6" />
                 </div>
                 <span className="text-[10px] font-mono uppercase tracking-widest text-cyan-600 dark:text-cyan-400 bg-cyan-500/10 px-2 py-0.5 rounded-full font-semibold">
                   Engineering
                 </span>
               </div>
-              <h3 className="text-xl font-bold font-heading text-foreground mb-1">
+              <h3 className="text-2xl font-bold font-heading text-foreground mb-2">
                 Custom Software Development
               </h3>
-              <p className="text-xs sm:text-sm text-muted-foreground leading-relaxed">
+              <p className="text-sm text-muted-foreground leading-relaxed">
                 Design and engineer tailored software applications that standard off-the-shelf SaaS cannot accommodate, solving unique business bottlenecks.
               </p>
               <CustomSoftwareVisual isHovered={hoveredCard === "srv-3"} />
             </div>
 
-            <div className="pt-3 border-t border-slate-100 dark:border-white/10 flex items-center justify-between">
-              <div className="flex gap-1.5">
+            <div className="mt-auto pt-4 border-t border-slate-100 dark:border-white/10 flex flex-wrap items-center justify-between gap-3">
+              <div className="flex flex-wrap gap-1.5">
                 {["React & Node", "TypeScript", "Secure Auth"].map((c) => (
                   <span key={c} className="text-[10px] font-mono px-2 py-0.5 rounded bg-slate-100 dark:bg-white/5 text-slate-700 dark:text-muted-foreground">
                     {c}
@@ -235,14 +235,14 @@ export const Services: React.FC<ServicesProps> = ({ onSelectService }) => {
             variant="bento"
             borderBeam
             glowColor="cyan"
-            className="p-6 flex flex-col justify-between"
+            className="min-w-0 p-6 sm:p-8"
             onMouseEnter={() => setHoveredCard("srv-4")}
             onMouseLeave={() => setHoveredCard(null)}
           >
             <div>
-              <div className="flex items-center justify-between mb-3">
-                <div className="w-10 h-10 rounded-xl bg-cyan-500/10 border border-cyan-500/20 text-cyan-600 dark:text-cyan-400 flex items-center justify-center">
-                  <Workflow className="w-5 h-5" />
+              <div className="flex items-center justify-between gap-3 mb-4">
+                <div className="w-12 h-12 shrink-0 rounded-xl bg-cyan-500/10 border border-cyan-500/20 text-cyan-600 dark:text-cyan-400 flex items-center justify-center">
+                  <Workflow className="w-6 h-6" />
                 </div>
                 <span className="text-[10px] font-mono uppercase tracking-widest text-cyan-600 dark:text-cyan-400 font-semibold">
                   Efficiency
@@ -257,7 +257,7 @@ export const Services: React.FC<ServicesProps> = ({ onSelectService }) => {
               <ProcessAutomationVisual isHovered={hoveredCard === "srv-4"} />
             </div>
 
-            <div className="pt-3 border-t border-slate-100 dark:border-white/10 flex items-center justify-between">
+            <div className="mt-auto pt-4 border-t border-slate-100 dark:border-white/10 flex flex-wrap items-center justify-between gap-3">
               <span className="text-[10px] font-mono text-muted-foreground">RPA · Approvals</span>
               <button
                 type="button"
@@ -276,14 +276,14 @@ export const Services: React.FC<ServicesProps> = ({ onSelectService }) => {
             variant="bento"
             borderBeam
             glowColor="violet"
-            className="p-6 flex flex-col justify-between"
+            className="min-w-0 p-6 sm:p-8"
             onMouseEnter={() => setHoveredCard("srv-5")}
             onMouseLeave={() => setHoveredCard(null)}
           >
             <div>
-              <div className="flex items-center justify-between mb-3">
-                <div className="w-10 h-10 rounded-xl bg-violet-500/10 border border-violet-500/20 text-violet-600 dark:text-violet-400 flex items-center justify-center">
-                  <Sparkles className="w-5 h-5" />
+              <div className="flex items-center justify-between gap-3 mb-4">
+                <div className="w-12 h-12 shrink-0 rounded-xl bg-violet-500/10 border border-violet-500/20 text-violet-600 dark:text-violet-400 flex items-center justify-center">
+                  <Sparkles className="w-6 h-6" />
                 </div>
                 <span className="text-[10px] font-mono uppercase tracking-widest text-violet-600 dark:text-violet-400 font-semibold">
                   Modernization
@@ -298,7 +298,7 @@ export const Services: React.FC<ServicesProps> = ({ onSelectService }) => {
               <DigitalTransformationVisual isHovered={hoveredCard === "srv-5"} />
             </div>
 
-            <div className="pt-3 border-t border-slate-100 dark:border-white/10 flex items-center justify-between">
+            <div className="mt-auto pt-4 border-t border-slate-100 dark:border-white/10 flex flex-wrap items-center justify-between gap-3">
               <span className="text-[10px] font-mono text-muted-foreground">Cloud-First</span>
               <button
                 type="button"
@@ -317,14 +317,14 @@ export const Services: React.FC<ServicesProps> = ({ onSelectService }) => {
             variant="bento"
             borderBeam
             glowColor="emerald"
-            className="p-6 flex flex-col justify-between"
+            className="min-w-0 p-6 sm:p-8"
             onMouseEnter={() => setHoveredCard("srv-6")}
             onMouseLeave={() => setHoveredCard(null)}
           >
             <div>
-              <div className="flex items-center justify-between mb-3">
-                <div className="w-10 h-10 rounded-xl bg-emerald-500/10 border border-emerald-500/20 text-emerald-600 dark:text-emerald-400 flex items-center justify-center">
-                  <Rocket className="w-5 h-5" />
+              <div className="flex items-center justify-between gap-3 mb-4">
+                <div className="w-12 h-12 shrink-0 rounded-xl bg-emerald-500/10 border border-emerald-500/20 text-emerald-600 dark:text-emerald-400 flex items-center justify-center">
+                  <Rocket className="w-6 h-6" />
                 </div>
                 <span className="text-[10px] font-mono uppercase tracking-widest text-emerald-600 dark:text-emerald-400 font-semibold">
                   Deployment
@@ -339,7 +339,7 @@ export const Services: React.FC<ServicesProps> = ({ onSelectService }) => {
               <SoftwareImplementationVisual isHovered={hoveredCard === "srv-6"} />
             </div>
 
-            <div className="pt-3 border-t border-slate-100 dark:border-white/10 flex items-center justify-between">
+            <div className="mt-auto pt-4 border-t border-slate-100 dark:border-white/10 flex flex-wrap items-center justify-between gap-3">
               <span className="text-[10px] font-mono text-muted-foreground">CRM & ERP Setup</span>
               <button
                 type="button"
@@ -358,14 +358,14 @@ export const Services: React.FC<ServicesProps> = ({ onSelectService }) => {
             variant="bento"
             borderBeam
             glowColor="indigo"
-            className="p-6 flex flex-col justify-between"
+            className="min-w-0 p-6 sm:p-8"
             onMouseEnter={() => setHoveredCard("srv-7")}
             onMouseLeave={() => setHoveredCard(null)}
           >
             <div>
-              <div className="flex items-center justify-between mb-3">
-                <div className="w-10 h-10 rounded-xl bg-indigo-500/10 border border-indigo-500/20 text-indigo-600 dark:text-indigo-400 flex items-center justify-center">
-                  <RefreshCw className="w-5 h-5" />
+              <div className="flex items-center justify-between gap-3 mb-4">
+                <div className="w-12 h-12 shrink-0 rounded-xl bg-indigo-500/10 border border-indigo-500/20 text-indigo-600 dark:text-indigo-400 flex items-center justify-center">
+                  <RefreshCw className="w-6 h-6" />
                 </div>
                 <span className="text-[10px] font-mono uppercase tracking-widest text-indigo-600 dark:text-indigo-400 font-semibold">
                   Zero Downtime
@@ -380,7 +380,7 @@ export const Services: React.FC<ServicesProps> = ({ onSelectService }) => {
               <SoftwareMigrationVisual isHovered={hoveredCard === "srv-7"} />
             </div>
 
-            <div className="pt-3 border-t border-slate-100 dark:border-white/10 flex items-center justify-between">
+            <div className="mt-auto pt-4 border-t border-slate-100 dark:border-white/10 flex flex-wrap items-center justify-between gap-3">
               <span className="text-[10px] font-mono text-muted-foreground">Zero Data Loss</span>
               <button
                 type="button"
@@ -399,14 +399,14 @@ export const Services: React.FC<ServicesProps> = ({ onSelectService }) => {
             variant="bento"
             borderBeam
             glowColor="indigo"
-            className="p-6 flex flex-col justify-between"
+            className="min-w-0 p-6 sm:p-8"
             onMouseEnter={() => setHoveredCard("srv-8")}
             onMouseLeave={() => setHoveredCard(null)}
           >
             <div>
-              <div className="flex items-center justify-between mb-3">
-                <div className="w-10 h-10 rounded-xl bg-indigo-500/10 border border-indigo-500/20 text-indigo-600 dark:text-indigo-400 flex items-center justify-center">
-                  <GraduationCap className="w-5 h-5" />
+              <div className="flex items-center justify-between gap-3 mb-4">
+                <div className="w-12 h-12 shrink-0 rounded-xl bg-indigo-500/10 border border-indigo-500/20 text-indigo-600 dark:text-indigo-400 flex items-center justify-center">
+                  <GraduationCap className="w-6 h-6" />
                 </div>
                 <span className="text-[10px] font-mono uppercase tracking-widest text-indigo-600 dark:text-indigo-400 font-semibold">
                   Team Adoption
@@ -421,7 +421,7 @@ export const Services: React.FC<ServicesProps> = ({ onSelectService }) => {
               <SoftwareTrainingVisual isHovered={hoveredCard === "srv-8"} />
             </div>
 
-            <div className="pt-3 border-t border-slate-100 dark:border-white/10 flex items-center justify-between">
+            <div className="mt-auto pt-4 border-t border-slate-100 dark:border-white/10 flex flex-wrap items-center justify-between gap-3">
               <span className="text-[10px] font-mono text-muted-foreground">99% Team Mastery</span>
               <button
                 type="button"
@@ -434,40 +434,36 @@ export const Services: React.FC<ServicesProps> = ({ onSelectService }) => {
             </div>
           </Card>
 
-          {/* Tile 9: Software Support (Wide Anchor Tile - spans 2 cols on lg) */}
+          {/* Tile 9: Software Support */}
           <Card
             id="srv-9"
             variant="bento"
             borderBeam
             glowColor="emerald"
-            className="md:col-span-2 lg:col-span-2 xl:col-span-4 p-6 sm:p-7 flex flex-col justify-between"
+            className="min-w-0 p-6 sm:p-8"
             onMouseEnter={() => setHoveredCard("srv-9")}
             onMouseLeave={() => setHoveredCard(null)}
           >
-            <div className="grid grid-cols-1 lg:grid-cols-12 gap-6 items-center">
-              <div className="lg:col-span-7">
-                <div className="flex items-center gap-3 mb-2">
-                  <div className="w-10 h-10 rounded-xl bg-emerald-500/10 border border-emerald-500/20 text-emerald-600 dark:text-emerald-400 flex items-center justify-center">
-                    <HeadphonesIcon className="w-5 h-5" />
-                  </div>
-                  <span className="text-[10px] font-mono uppercase tracking-widest text-emerald-600 dark:text-emerald-400 bg-emerald-500/10 px-2.5 py-0.5 rounded-full font-semibold">
-                    Mission-Critical 24/7 SLA
-                  </span>
+            <div>
+              <div className="flex items-center justify-between gap-3 mb-4">
+                <div className="w-12 h-12 shrink-0 rounded-xl bg-emerald-500/10 border border-emerald-500/20 text-emerald-600 dark:text-emerald-400 flex items-center justify-center">
+                  <HeadphonesIcon className="w-6 h-6" />
                 </div>
-                <h3 className="text-xl font-bold font-heading text-foreground mb-1">
-                  Software Support & SLA Maintenance
-                </h3>
-                <p className="text-xs sm:text-sm text-muted-foreground leading-relaxed">
-                  Continuous enterprise-grade technical support, automated infrastructure health monitoring, API maintenance, and rapid SLA-guaranteed issue resolution based in New Delhi.
-                </p>
+                <span className="text-[10px] font-mono uppercase tracking-widest text-emerald-600 dark:text-emerald-400 bg-emerald-500/10 px-2.5 py-0.5 rounded-full font-semibold">
+                  Mission-Critical 24/7 SLA
+                </span>
               </div>
-              <div className="lg:col-span-5">
-                <SoftwareSupportVisual isHovered={hoveredCard === "srv-9"} />
-              </div>
+              <h3 className="text-2xl font-bold font-heading text-foreground mb-2">
+                Software Support & SLA Maintenance
+              </h3>
+              <p className="text-sm text-muted-foreground leading-relaxed">
+                Continuous enterprise-grade technical support, automated infrastructure health monitoring, API maintenance, and rapid SLA-guaranteed issue resolution based in New Delhi.
+              </p>
+              <SoftwareSupportVisual isHovered={hoveredCard === "srv-9"} />
             </div>
 
-            <div className="pt-3 mt-2 border-t border-slate-100 dark:border-white/10 flex items-center justify-between">
-              <div className="flex gap-2">
+            <div className="mt-auto pt-4 border-t border-slate-100 dark:border-white/10 flex flex-wrap items-center justify-between gap-3">
+              <div className="flex flex-wrap gap-2">
                 {["24/7 Monitoring", "Guaranteed SLA", "API Health Checks"].map((c) => (
                   <span key={c} className="text-[10px] font-mono px-2 py-0.5 rounded bg-slate-100 dark:bg-white/5 text-slate-700 dark:text-muted-foreground">
                     {c}
