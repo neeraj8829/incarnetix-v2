@@ -1,12 +1,19 @@
 import React from "react";
 import logo from "@/assets/logo.png";
-import { Sparkles, MessageSquare, PhoneCall, CheckSquare } from "lucide-react";
+import kommoIcon from "@/assets/kommo.png";
+import wazzup24Icon from "@/assets/wazzup24.png";
+import pipedriveIcon from "@/assets/pipedrive.png";
+import margIcon from "@/assets/Marg.png";
+import hrOneIcon from "@/assets/HrONe.png";
+import freshworksIcon from "@/assets/Freshworks.png";
+import myOperatorIcon from "@/assets/MyOperator.png";
+import taskopadIcon from "@/assets/taskopad.png";
+import { Sparkles } from "lucide-react";
 
 interface OrbitNode {
   name: string;
   category: string;
-  icon: React.ReactNode;
-  color: string;
+  icon: string;
 }
 
 // Verified real enterprise software platforms integrated by IncarnetiX
@@ -14,29 +21,17 @@ const innerRingNodes: OrbitNode[] = [
   {
     name: "Kommo",
     category: "CRM Pipeline",
-    color: "from-blue-500 to-indigo-600",
-    icon: (
-      <svg className="w-5 h-5 text-white" viewBox="0 0 24 24" fill="currentColor">
-        <path d="M12 2L2 7l10 5 10-5-10-5zM2 17l10 5 10-5M2 12l10 5 10-5" />
-      </svg>
-    ),
+    icon: kommoIcon,
   },
   {
-    name: "Wazzup",
-    category: "WhatsApp API",
-    color: "from-emerald-500 to-teal-600",
-    icon: <MessageSquare className="w-5 h-5 text-white" />,
+    name: "Wazzup24",
+    category: "WhatsApp & Messaging",
+    icon: wazzup24Icon,
   },
   {
     name: "Pipedrive",
     category: "Sales Automation",
-    color: "from-green-600 to-emerald-700",
-    icon: (
-      <svg className="w-5 h-5 text-white" viewBox="0 0 24 24" fill="currentColor">
-        <circle cx="12" cy="12" r="9" />
-        <path d="M10 8h4a2 2 0 0 1 2 2v4a2 2 0 0 1-2 2h-4z" fill="#000" />
-      </svg>
-    ),
+    icon: pipedriveIcon,
   },
 ];
 
@@ -44,46 +39,27 @@ const outerRingNodes: OrbitNode[] = [
   {
     name: "Marg ERP",
     category: "Billing & GST",
-    color: "from-amber-500 to-orange-600",
-    icon: (
-      <svg className="w-5 h-5 text-white" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2">
-        <rect x="3" y="3" width="18" height="18" rx="2" />
-        <path d="M7 17V7l5 5 5-5v10" />
-      </svg>
-    ),
+    icon: margIcon,
   },
   {
     name: "HrOne",
-    category: "HRMS Automation",
-    color: "from-rose-500 to-pink-600",
-    icon: (
-      <svg className="w-5 h-5 text-white" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2">
-        <circle cx="12" cy="7" r="4" />
-        <path d="M6 21v-2a4 4 0 0 1 4-4h4a4 4 0 0 1 4 4v2" />
-      </svg>
-    ),
+    category: "HR & Payroll",
+    icon: hrOneIcon,
   },
   {
     name: "Freshworks",
-    category: "Omnichannel Desk",
-    color: "from-cyan-500 to-blue-600",
-    icon: (
-      <svg className="w-5 h-5 text-white" viewBox="0 0 24 24" fill="currentColor">
-        <path d="M12 2a10 10 0 1 0 10 10A10 10 0 0 0 12 2zm1 14.93V18h-2v-1.07A6 6 0 0 1 6.07 12H7a5 5 0 0 0 5 5v-1a4 4 0 0 0-4-4h1a3 3 0 0 1 3 3z" />
-      </svg>
-    ),
+    category: "Customer Support",
+    icon: freshworksIcon,
   },
   {
     name: "MyOperator",
-    category: "Cloud Telephony",
-    color: "from-violet-500 to-purple-600",
-    icon: <PhoneCall className="w-5 h-5 text-white" />,
+    category: "Cloud Calling",
+    icon: myOperatorIcon,
   },
   {
     name: "Taskopad",
     category: "Task Tracking",
-    color: "from-indigo-500 to-cyan-600",
-    icon: <CheckSquare className="w-5 h-5 text-white" />,
+    icon: taskopadIcon,
   },
 ];
 
@@ -121,10 +97,14 @@ export const OrbitSystem: React.FC<{ className?: string }> = ({ className = "" }
               <div className="animate-counter-rotate-ccw pointer-events-auto">
                 <div className="relative group/node flex flex-col items-center">
                   <div
-                    className={`w-11 h-11 rounded-2xl p-2.5 flex items-center justify-center shadow-lg bg-gradient-to-tr ${node.color} border border-white/20 transition-transform duration-300 hover:scale-125 cursor-pointer`}
+                    className="w-12 h-12 rounded-2xl p-1.5 flex items-center justify-center shadow-lg bg-white dark:bg-slate-900 border border-slate-200 dark:border-white/20 transition-transform duration-300 hover:scale-125 cursor-pointer"
                     title={`${node.name} — ${node.category}`}
                   >
-                    {node.icon}
+                    <img
+                      src={node.icon}
+                      alt={node.name}
+                      className="w-full h-full object-contain rounded-lg"
+                    />
                   </div>
                   <span className="absolute -bottom-6 px-2 py-0.5 rounded-md bg-slate-900/90 dark:bg-slate-950/95 text-white text-[10px] font-mono whitespace-nowrap opacity-0 group-hover/node:opacity-100 transition-opacity pointer-events-none border border-white/10 shadow-sm">
                     {node.name}
@@ -156,10 +136,14 @@ export const OrbitSystem: React.FC<{ className?: string }> = ({ className = "" }
               <div className="animate-counter-rotate-cw pointer-events-auto">
                 <div className="relative group/node flex flex-col items-center">
                   <div
-                    className={`w-10 h-10 rounded-2xl p-2 flex items-center justify-center shadow-md bg-gradient-to-tr ${node.color} border border-white/20 transition-transform duration-300 hover:scale-125 cursor-pointer`}
+                    className="w-11 h-11 rounded-2xl p-1.5 flex items-center justify-center shadow-md bg-white dark:bg-slate-900 border border-slate-200 dark:border-white/20 transition-transform duration-300 hover:scale-125 cursor-pointer"
                     title={`${node.name} — ${node.category}`}
                   >
-                    {node.icon}
+                    <img
+                      src={node.icon}
+                      alt={node.name}
+                      className="w-full h-full object-contain rounded-lg"
+                    />
                   </div>
                   <span className="absolute -bottom-6 px-2 py-0.5 rounded-md bg-slate-900/90 dark:bg-slate-950/95 text-white text-[10px] font-mono whitespace-nowrap opacity-0 group-hover/node:opacity-100 transition-opacity pointer-events-none border border-white/10 shadow-sm">
                     {node.name}

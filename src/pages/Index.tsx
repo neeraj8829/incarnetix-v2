@@ -3,6 +3,7 @@ import { Phone } from "lucide-react";
 import Navbar from "@/components/ui/navbar";
 import Hero from "@/components/sections/Hero";
 import StatsBand from "@/components/sections/StatsBand";
+import About from "@/components/sections/About";
 import IntegrationsMarquee from "@/components/sections/IntegrationsMarquee";
 import Services from "@/components/sections/Services";
 import Process from "@/components/sections/Process";
@@ -72,7 +73,10 @@ export const Index: React.FC = () => {
         {/* 2. Animated Count-up Stats Band */}
         <StatsBand />
 
-        {/* 3. Partner Software & Integrations Marquee (Wrapped in Scroll-Driven Circle Mask) */}
+        {/* 3. About IncarnetiX */}
+        <About />
+
+        {/* 4. Partner Software & Integrations Marquee (Wrapped in Scroll-Driven Circle Mask) */}
         <CircleMaskTransition>
           <IntegrationsMarquee />
         </CircleMaskTransition>

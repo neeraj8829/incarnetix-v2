@@ -1,7 +1,6 @@
 import React, { useEffect, useRef, useState } from "react";
 import { TrendingUp, ShieldCheck, Clock, Layers } from "lucide-react";
 import { Card, CardGroup } from "@/components/ui/card-system";
-import { RadialProgressRing } from "@/components/ui/radial-progress-ring";
 
 interface StatItem {
   id: string;
@@ -16,10 +15,10 @@ interface StatItem {
 const stats: StatItem[] = [
   {
     id: "stat-1",
-    value: 99,
-    suffix: "%",
-    label: "Efficiency Rate",
-    sublabel: "Across automated business workflows",
+    value: 4,
+    suffix: " Steps",
+    label: "Guided Delivery",
+    sublabel: "Discover, plan, connect, and support",
     icon: TrendingUp,
     sparkline: "sparkline",
   },
@@ -28,7 +27,7 @@ const stats: StatItem[] = [
     value: 1,
     suffix: "",
     label: "Unified Platform",
-    sublabel: "Eliminating multi-software silos",
+    sublabel: "All your business tools working together",
     icon: Layers,
     sparkline: "ring",
   },
@@ -37,7 +36,7 @@ const stats: StatItem[] = [
     value: 24,
     suffix: "/7",
     label: "Continuous Support",
-    sublabel: "Dedicated architecture monitoring",
+    sublabel: "Dedicated help whenever your team needs it",
     icon: Clock,
     sparkline: "wave",
   },
@@ -45,8 +44,8 @@ const stats: StatItem[] = [
     id: "stat-4",
     value: 13,
     suffix: "+",
-    label: "Core Integrations",
-    sublabel: "Enterprise CRM, ERP & HR systems",
+    label: "Tool Integrations",
+    sublabel: "Sales, billing, HR & messaging apps",
     icon: ShieldCheck,
     sparkline: "bars",
   },
@@ -115,13 +114,9 @@ export const StatsBand: React.FC = () => {
                     <div className="p-2.5 rounded-xl bg-indigo-500/10 text-indigo-600 dark:text-indigo-400 group-hover:bg-indigo-600 group-hover:text-white transition-colors shadow-sm">
                       <Icon className="w-5 h-5" />
                     </div>
-                    {stat.id === "stat-1" ? (
-                      <RadialProgressRing value={99} size={48} strokeWidth={4} suffix="%" />
-                    ) : (
-                      <span className="text-[10px] font-mono uppercase tracking-widest text-muted-foreground font-semibold">
-                        Verified
-                      </span>
-                    )}
+                    <span className="text-[10px] font-mono uppercase tracking-widest text-muted-foreground font-semibold">
+                      Included
+                    </span>
                   </div>
 
                   <div className="flex items-baseline gap-1">
@@ -194,7 +189,7 @@ export const StatsBand: React.FC = () => {
                   )}
 
                   <span className="text-[10px] font-mono text-muted-foreground uppercase">
-                    Platform Metric
+                    Key Benefit
                   </span>
                 </div>
               </Card>

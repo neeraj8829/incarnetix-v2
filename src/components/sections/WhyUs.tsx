@@ -18,78 +18,78 @@ interface Differentiator {
 const differentiators: Differentiator[] = [
   {
     id: "unified",
-    title: "Unified Multi-Software Ecosystem",
-    shortDesc: "Eliminate 8+ fragmented SaaS tabs with one centralized control room.",
+    title: "One Connected Workspace",
+    shortDesc: "Replace scattered tabs and manual copy-pasting with one connected system.",
     icon: Layers,
-    eyebrow: "Holistic Architecture",
+    eyebrow: "Connected Tools",
     badge: "1 Platform",
     details:
-      "Most businesses juggle disconnected CRMs, ERPs, HRMS, and messaging apps, leaking hundreds of operational hours into manual copy-pasting. IncarnetiX creates an interconnected digital nervous system where every transaction propagates in real time.",
+      "Most businesses juggle disconnected sales, billing, HR, and messaging apps, losing hours every week to manual copy-pasting. IncarnetiX connects your tools so updates flow automatically across departments.",
     stats: [
-      { label: "Software Silos", value: "0" },
-      { label: "Data Integrity", value: "100%" },
+      { label: "Disconnected Tools", value: "0" },
+      { label: "Source of Truth", value: "Shared" },
     ],
     bulletPoints: [
-      "Synchronized real-time webhooks across all applications",
-      "Single operational source of truth for leadership",
+      "Automatic updates across all your connected apps",
+      "One clear view of operations for leadership",
       "No duplicate data entry between sales, billing, and inventory",
     ],
   },
   {
     id: "security",
-    title: "Enterprise Security & DPDP Compliance",
-    shortDesc: "Bank-grade data residency, end-to-end encryption, and role governance.",
+    title: "Business Security & Privacy",
+    shortDesc: "Encrypted data, clear team permissions, and built-in privacy safeguards.",
     icon: Lock,
-    eyebrow: "Governance",
-    badge: "AES-256",
+    eyebrow: "Data Safety",
+    badge: "Protected",
     details:
-      "Enterprise automation demands ironclad security. All data streams are encrypted in transit via TLS 1.3 and at rest with AES-256. Granular role-based access control guarantees employees only view what their clearance permits.",
+      "Your business data stays safe and organized. Information is encrypted, and role-based permissions ensure team members only see and edit the records relevant to their job.",
     stats: [
-      { label: "Encryption", value: "TLS 1.3" },
-      { label: "Audit Trails", value: "24/7" },
+      { label: "Data Protection", value: "Encrypted" },
+      { label: "Access Control", value: "Role-Based" },
     ],
     bulletPoints: [
-      "Indian Digital Personal Data Protection (DPDP) alignment",
-      "Automated disaster recovery with isolated sandbox staging",
-      "Strict zero-knowledge access policies for proprietary IP",
+      "Aligned with Indian data privacy (DPDP) standards",
+      "Regular backups and safe recovery procedures",
+      "Clear activity history for important business changes",
     ],
   },
   {
     id: "cutover",
-    title: "Zero-Disruption Live Cutover",
-    shortDesc: "Migrate historical and live records without losing a single order or customer.",
+    title: "Smooth, Safe Switchover",
+    shortDesc: "Move your historical and live records without disrupting daily work.",
     icon: Zap,
     eyebrow: "Continuity",
-    badge: "0 Downtime",
+    badge: "No Disruption",
     details:
-      "We test all schema mappings, API edge cases, and rollback procedures in pre-production staging. When cutover day arrives, historical and real-time records shift smoothly while business continues uninterrupted.",
+      "We test every connection and data transfer in a safe preview environment first. When it is time to go live, your records move over smoothly while your team keeps working without interruption.",
     stats: [
-      { label: "Cutover Downtime", value: "0 min" },
-      { label: "Record Retention", value: "100%" },
+      { label: "Daily Disruption", value: "Minimal" },
+      { label: "Record Check", value: "Verified" },
     ],
     bulletPoints: [
-      "Parallel sandbox testing before live production switch",
-      "Instant automated rollback safeguards",
-      "Complete historical verification audit before decommissioning old tools",
+      "Preview testing before going live",
+      "Safe backup safeguards in case anything needs adjusting",
+      "Full record check before retiring old spreadsheets or tools",
     ],
   },
   {
     id: "ai-agents",
-    title: "Custom Autonomous AI Agents",
-    shortDesc: "Purpose-built LLM agents calibrated to your company's proprietary SOPs.",
+    title: "Tailored AI Assistants",
+    shortDesc: "Practical AI tools trained on your company's own processes and FAQs.",
     icon: Bot,
-    eyebrow: "Agentic Workers",
-    badge: "Custom LLMs",
+    eyebrow: "Smart Assistants",
+    badge: "Custom AI",
     details:
-      "Instead of generic chatbots, we deploy tailored autonomous agents that read your company knowledge base, triage WhatsApp & email leads, reconcile incoming invoices with OCR, and auto-update your CRM pipeline.",
+      "Instead of generic chatbots, we set up AI assistants that know your business processes—helping answer common customer questions, pull details from documents, and route requests to the right team.",
     stats: [
-      { label: "Response Time", value: "< 5s" },
-      { label: "Human Escalation", value: "Selective" },
+      { label: "Reply Speed", value: "Instant" },
+      { label: "Team Handoff", value: "Built-In" },
     ],
     bulletPoints: [
-      "Context-aware WhatsApp & omnichannel triage bots",
-      "Automated invoice OCR and ledger reconciliation",
-      "Autonomous self-correction with audit logs",
+      "Helpful WhatsApp and customer inquiry assistants",
+      "Automatic reading of invoices and incoming documents",
+      "Easy handoff to a human team member whenever needed",
     ],
   },
 ];
@@ -113,7 +113,7 @@ export const WhyUs: React.FC = () => {
             <span className="text-gradient-indigo">The Multi-Software Chaos</span>
           </h2>
           <p className="text-base sm:text-lg text-muted-foreground mt-4 leading-relaxed">
-            Explore our architectural differentiators. Select a capability to inspect its technical safeguards and operational impact.
+            Explore what sets our approach apart. Select any feature to see how it helps your team work faster and safer.
           </p>
         </div>
 

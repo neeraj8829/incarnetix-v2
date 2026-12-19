@@ -64,7 +64,7 @@ export const ContactPopup: React.FC<ContactPopupProps> = ({ isOpen, onClose }) =
             Schedule a Free Consultation
           </DialogTitle>
           <p className="text-xs text-muted-foreground mt-1 max-w-xs mx-auto leading-relaxed">
-            Discuss your company's workflows with an IncarnetiX automation architect.
+            Discuss your company's workflows with an IncarnetiX automation specialist.
           </p>
         </DialogHeader>
 
@@ -93,7 +93,7 @@ export const ContactPopup: React.FC<ContactPopupProps> = ({ isOpen, onClose }) =
                 type="text"
                 name="name"
                 required
-                placeholder="Your full name"
+                placeholder="e.g. Ved Prakash"
                 value={formData.name}
                 onChange={handleChange}
                 className="w-full pl-10 pr-4 py-2.5 rounded-xl bg-slate-50 dark:bg-slate-900 border border-slate-300 dark:border-white/10 text-sm text-foreground dark:text-white placeholder:text-muted-foreground focus:border-indigo-500 focus:ring-1 focus:ring-indigo-500"
@@ -106,7 +106,7 @@ export const ContactPopup: React.FC<ContactPopupProps> = ({ isOpen, onClose }) =
                 type="email"
                 name="email"
                 required
-                placeholder="Work email address"
+                placeholder="e.g. ved@incarnetix.com"
                 value={formData.email}
                 onChange={handleChange}
                 className="w-full pl-10 pr-4 py-2.5 rounded-xl bg-slate-50 dark:bg-slate-900 border border-slate-300 dark:border-white/10 text-sm text-foreground dark:text-white placeholder:text-muted-foreground focus:border-indigo-500 focus:ring-1 focus:ring-indigo-500"
@@ -118,7 +118,7 @@ export const ContactPopup: React.FC<ContactPopupProps> = ({ isOpen, onClose }) =
               <input
                 type="tel"
                 name="phone"
-                placeholder="Phone number (e.g. +91 9773880816)"
+                placeholder="e.g. +91-9773880816"
                 value={formData.phone}
                 onChange={handleChange}
                 className="w-full pl-10 pr-4 py-2.5 rounded-xl bg-slate-50 dark:bg-slate-900 border border-slate-300 dark:border-white/10 text-sm text-foreground dark:text-white placeholder:text-muted-foreground focus:border-indigo-500 focus:ring-1 focus:ring-indigo-500"

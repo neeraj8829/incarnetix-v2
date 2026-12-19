@@ -38,7 +38,7 @@ export const PrivacyPolicy: React.FC = () => {
             Privacy Policy
           </h1>
           <p className="text-sm text-muted-foreground">
-            Last Updated: February 2025 · IncarnetiX Tech Pvt. Ltd. (New Delhi, India)
+            Last Updated: January 2027 · IncarnetiX Tech Pvt. Ltd. (New Delhi, India)
           </p>
         </div>
 

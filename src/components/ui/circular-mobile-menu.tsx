@@ -148,7 +148,7 @@ export const CircularMobileMenu: React.FC<CircularMobileMenuProps> = ({
               Book Consultation
             </button>
             <div className="text-center text-xs text-muted-foreground font-mono">
-              hey@incarnetix.com · +91-9773880816 · New Delhi, India
+              hey@incarnetix.com · 011-40536509 | +91-9773880816 · New Delhi, India
             </div>
           </motion.div>
         </motion.div>

@@ -38,7 +38,7 @@ export const TermsOfService: React.FC = () => {
             Terms & Conditions
           </h1>
           <p className="text-sm text-muted-foreground">
-            Last Updated: February 2025 · IncarnetiX Tech Pvt. Ltd. (New Delhi, India)
+            Last Updated: January 2027 · IncarnetiX Tech Pvt. Ltd. (New Delhi, India)
           </p>
         </div>
 
@@ -52,8 +52,8 @@ export const TermsOfService: React.FC = () => {
             <MapPin className="w-5 h-5 text-indigo-600 dark:text-indigo-400 shrink-0 mt-0.5" />
             <div className="text-xs">
               <strong className="text-foreground">Registered Entity:</strong> IncarnetiX Tech Pvt. Ltd.<br />
-              <strong className="text-foreground">Headquarters:</strong> New Delhi, India: Sector 17, Rohini, New Delhi 110089.<br />
-              <strong className="text-foreground">Inquiries:</strong> hey@incarnetix.com | +91-9773880816
+              <strong className="text-foreground">Headquarters:</strong> New Delhi, India.<br />
+              <strong className="text-foreground">Inquiries:</strong> hey@incarnetix.com | 011-40536509 | +91-9773880816
             </div>
           </div>
 

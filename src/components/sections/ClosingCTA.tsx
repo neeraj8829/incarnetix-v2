@@ -42,17 +42,20 @@ export const ClosingCTA: React.FC = () => {
               onClick={scrollToContact}
               className="w-full sm:w-auto px-8 py-4 text-base"
             >
-              <span>Schedule Architecture Consultation</span>
+              <span>Schedule a Free Consultation</span>
               <ArrowRight className="w-4 h-4" />
             </CircularFillButton>
 
-            <a
-              href="tel:+919773880816"
-              className="w-full sm:w-auto inline-flex items-center justify-center gap-2 px-6 py-4 rounded-full text-base font-medium text-slate-800 dark:text-white bg-white hover:bg-slate-50 dark:bg-white/10 dark:hover:bg-white/15 transition-all border border-slate-200 dark:border-white/20 shadow-sm"
-            >
-              <Phone className="w-4 h-4 text-emerald-600 dark:text-emerald-400" />
-              <span>+91-9773880816</span>
-            </a>
+            <div className="w-full sm:w-auto inline-flex items-center justify-center gap-2 px-6 py-4 rounded-full text-base font-medium text-slate-800 dark:text-white bg-white hover:bg-slate-50 dark:bg-white/10 dark:hover:bg-white/15 transition-all border border-slate-200 dark:border-white/20 shadow-sm">
+              <Phone className="w-4 h-4 text-emerald-600 dark:text-emerald-400 shrink-0" />
+              <a href="tel:01140536509" className="hover:underline">
+                011-40536509
+              </a>
+              <span className="text-slate-400">|</span>
+              <a href="tel:+919773880816" className="hover:underline">
+                +91-9773880816
+              </a>
+            </div>
           </div>
 
           <div className="flex items-center justify-center gap-6 text-xs text-slate-500 dark:text-slate-400 font-mono">
