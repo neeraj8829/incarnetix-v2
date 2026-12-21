@@ -120,8 +120,8 @@ export const Card: React.FC<CardProps> = ({
             : undefined,
         transition:
           variant === "tilt"
-            ? "transform 0.15s ease-out, opacity 0.3s ease, border-color 0.3s ease"
-            : "transform 0.3s cubic-bezier(0.22, 1, 0.36, 1), opacity 0.3s ease, border-color 0.3s ease",
+            ? "transform 0.15s ease-out, opacity 0.45s ease, border-color 0.45s ease"
+            : "transform 0.5s cubic-bezier(0.22, 1, 0.36, 1), opacity 0.45s ease, border-color 0.45s ease",
         animationDelay: index ? `${index * 0.08}s` : undefined,
       }}
       className={cn(
@@ -159,7 +159,7 @@ export const Card: React.FC<CardProps> = ({
       {borderBeam && (
         <div
           className={cn(
-            "pointer-events-none absolute inset-0 rounded-2xl border-2 transition-opacity duration-500",
+            "pointer-events-none absolute inset-0 rounded-2xl border-2 transition-opacity duration-700 ease-out",
             isHovered ? "opacity-100" : "opacity-0"
           )}
           style={{

@@ -1,14 +1,12 @@
 import React from "react";
-import { Mail, Sparkles, ArrowRight } from "lucide-react";
-import { CircularFillButton } from "@/components/ui/circular-button";
+import { Mail, ArrowRight } from "lucide-react";
 
 export const Careers: React.FC = () => {
   return (
-    <section id="careers" className="py-20 lg:py-28 section-alt relative overflow-hidden border-t border-slate-200 dark:border-white/10">
+    <section id="careers" className="py-14 lg:py-20 section-alt relative overflow-hidden border-t border-slate-200 dark:border-white/10">
       <div className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
         {/* Eyebrow */}
-        <div className="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full border border-indigo-500/30 bg-indigo-500/10 text-indigo-600 dark:text-indigo-400 text-xs font-mono uppercase tracking-wider mb-6">
-          <Sparkles className="w-3.5 h-3.5 text-cyan-500 dark:text-cyan-400" />
+        <div className="eyebrow mb-3 justify-center">
           <span>Work With Us</span>
         </div>
 

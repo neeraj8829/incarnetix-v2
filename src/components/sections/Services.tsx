@@ -129,15 +129,11 @@ export function Services({ onSelectService }: ServicesProps) {
   };
 
   return (
-    <section id="services" className="relative overflow-hidden py-20 lg:py-32">
-      <div className="aurora-indigo top-1/3 left-0 w-96 h-96 -z-10" />
-      <div className="aurora-cyan bottom-10 right-0 w-96 h-96 -z-10" />
-
+    <section id="services" className="relative overflow-hidden py-14 lg:py-20">
       <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
-        <div className="mx-auto mb-16 max-w-3xl text-center sm:mb-20">
+        <div className="mx-auto mb-10 max-w-3xl text-center sm:mb-12">
           <h2 className="tracking-tight text-foreground">
-            Services to simplify<br />
-            <span className="text-gradient-indigo">how your business works</span>
+            Services to simplify how your business works
           </h2>
           <p className="mt-4 text-base leading-relaxed text-muted-foreground sm:text-lg">
             Connect the tools you already use, cut down on manual work, and help your team get more out of its software.
@@ -162,12 +158,16 @@ export function Services({ onSelectService }: ServicesProps) {
                 id={name}
                 variant="bento"
                 borderBeam
-                className="group h-full min-w-0 p-5 sm:p-6 transition-transform duration-300 hover:-translate-y-1.5"
+                className="group h-full min-w-0 p-5 sm:p-6 transition-transform duration-500 ease-out hover:-translate-y-1.5"
               >
-                <div className="mb-3 flex size-10 items-center justify-center rounded-xl border border-indigo-500/20 bg-indigo-500/10 text-indigo-600 dark:text-indigo-300 transition-all duration-300 group-hover:scale-105 group-hover:border-transparent group-hover:bg-gradient-to-br group-hover:from-indigo-600 group-hover:to-cyan-500 group-hover:text-white group-hover:shadow-md">
-                  <Icon className="size-5 transition-transform duration-300 group-hover:scale-110" aria-hidden="true" />
+                <div className="relative mb-3 flex size-10 items-center justify-center overflow-hidden rounded-xl border border-indigo-500/20 bg-indigo-500/10 text-indigo-600 dark:text-indigo-300 transition-[transform,border-color,color,box-shadow] duration-700 ease-out group-hover:scale-105 group-hover:border-transparent group-hover:text-white group-hover:shadow-md">
+                  <span
+                    className="pointer-events-none absolute left-1/2 top-1/2 w-[145%] pb-[145%] -translate-x-1/2 -translate-y-1/2 rounded-full bg-gradient-to-br from-indigo-600 to-cyan-500 scale-0 transition-transform duration-700 ease-out group-hover:scale-100"
+                    aria-hidden="true"
+                  />
+                  <Icon className="relative z-10 size-5 transition-transform duration-700 ease-out group-hover:scale-110" aria-hidden="true" />
                 </div>
-                <h3 className="mb-2 font-heading text-xl font-bold text-foreground transition-colors duration-200 group-hover:text-indigo-600 dark:group-hover:text-indigo-300">
+                <h3 className="mb-2 font-heading text-xl font-bold text-foreground transition-colors duration-500 ease-out group-hover:text-indigo-600 dark:group-hover:text-indigo-300">
                   {name}
                 </h3>
                 <p className="mb-4 text-sm leading-relaxed text-muted-foreground">{description}</p>
@@ -181,7 +181,7 @@ export function Services({ onSelectService }: ServicesProps) {
                       className="inline-flex items-center gap-2 text-sm font-semibold text-indigo-600 hover:underline dark:text-indigo-300"
                     >
                       <span>Ask us about this</span>
-                      <ArrowRight className="size-4 transition-transform duration-300 group-hover:translate-x-1.5" aria-hidden="true" />
+                      <ArrowRight className="size-4 transition-transform duration-500 ease-out group-hover:translate-x-1.5" aria-hidden="true" />
                     </button>
                   </div>
                 </div>

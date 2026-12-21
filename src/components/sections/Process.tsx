@@ -91,17 +91,16 @@ export const Process: React.FC = () => {
     <section
       id="process"
       ref={containerRef}
-      className="py-20 lg:py-32 section-alt relative overflow-hidden border-t border-slate-200 dark:border-white/10"
+      className="py-14 lg:py-20 section-alt relative overflow-hidden border-t border-slate-200 dark:border-white/10"
     >
       <div className="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8">
         {/* Section Heading */}
-        <div className="text-center max-w-3xl mx-auto mb-16 sm:mb-20">
+        <div className="text-center max-w-3xl mx-auto mb-10 sm:mb-12">
           <div className="eyebrow mb-3 justify-center">
             <span>Methodology</span>
           </div>
           <h2 className="text-foreground tracking-tight">
-            How We Work: <br />
-            <span className="text-gradient-indigo">From Chaos to Continuous Automation</span>
+            How We Work: From Chaos to Continuous Automation
           </h2>
           <p className="text-base sm:text-lg text-muted-foreground mt-4 leading-relaxed">
             A clear, step-by-step delivery process designed to keep your daily work running smoothly and help your team adopt new tools with confidence.

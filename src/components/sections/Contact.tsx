@@ -18,6 +18,7 @@ import {
 } from "lucide-react";
 import { sendContactEmail } from "@/services/emailService";
 import { ContactFormData } from "@/types/email";
+import { CircularFillButton } from "@/components/ui/circular-button";
 
 interface ContactProps {
   selectedService?: string;
@@ -254,21 +255,20 @@ export const Contact: React.FC<ContactProps> = ({ selectedService = "" }) => {
   return (
     <section
       id="contact"
-      className="py-20 lg:py-32 relative overflow-hidden section-alt border-t border-slate-200 dark:border-white/10"
+      className="py-14 lg:py-20 relative overflow-hidden section-alt border-t border-slate-200 dark:border-white/10"
     >
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         {/* Section Heading */}
-        <div className="text-center max-w-3xl mx-auto mb-16 sm:mb-20">
+        <div className="text-center max-w-3xl mx-auto mb-10 sm:mb-12">
           <div className="eyebrow mb-3 justify-center">
             <Mail className="w-4 h-4 text-indigo-600 dark:text-indigo-400" />
-            <span>Consultation & Architecture</span>
+            <span>Get in Touch</span>
           </div>
           <h2 className="text-foreground tracking-tight">
-            Let's Automate Your <br />
-            <span className="text-gradient-indigo">Business Operations</span>
+            Let&apos;s Automate Your Business Operations
           </h2>
           <p className="text-base sm:text-lg text-muted-foreground mt-4 leading-relaxed">
-            Eliminate operational bottlenecks, synchronize your multi-software stack, and scale without manual overhead. We review every architectural inquiry within 24 business hours.
+            Connect your tools, reduce manual work, and scale smoothly. We review every inquiry within 1 business day.
           </p>
         </div>
 
@@ -296,7 +296,7 @@ export const Contact: React.FC<ContactProps> = ({ selectedService = "" }) => {
                       <Mail className="w-5 h-5" />
                     </div>
                     <div className="min-w-0">
-                      <div className="text-[10px] font-mono uppercase text-muted-foreground">General & Technical Inquiries</div>
+                      <div className="text-[10px] font-mono uppercase text-muted-foreground">Email Us</div>
                       <a href="mailto:hey@incarnetix.com" className="text-sm font-semibold text-foreground hover:text-indigo-600 dark:hover:text-indigo-400 truncate block">
                         hey@incarnetix.com
                       </a>
@@ -392,8 +392,10 @@ export const Contact: React.FC<ContactProps> = ({ selectedService = "" }) => {
           {/* Right Column: Multi-Step Interactive Form (7 cols) */}
           <div className="lg:col-span-7">
             <div
-              className={`rounded-3xl glass-card p-6 sm:p-10 border border-slate-200 dark:border-white/10 shadow-2xl relative bg-white/95 dark:bg-slate-900/90 ${
-                shakeStep ? "animate-bounce" : ""
+              className={`rounded-3xl glass-card p-6 sm:p-10 border shadow-2xl relative bg-white/95 dark:bg-slate-900/90 transition-colors ${
+                shakeStep
+                  ? "border-rose-500/60 dark:border-rose-500/50"
+                  : "border-slate-200 dark:border-white/10"
               }`}
             >
               {/* If Success: Animated Confirmation State */}
@@ -412,8 +414,8 @@ export const Contact: React.FC<ContactProps> = ({ selectedService = "" }) => {
                     </h3>
                     <p className="text-sm text-muted-foreground max-w-md mx-auto mt-2 leading-relaxed">
                       We've logged your request for{" "}
-                      <strong className="text-foreground">{formData.services.join(", ")}</strong>. Our systems architecture team in New Delhi will review your specs and email you at{" "}
-                      <strong className="text-foreground">{formData.email}</strong> within 24 business hours.
+                      <strong className="text-foreground">{formData.services.join(", ")}</strong>. Our team in New Delhi will review your request and email you at{" "}
+                      <strong className="text-foreground">{formData.email}</strong> within 1 business day.
                     </p>
                   </div>
 
@@ -729,7 +731,7 @@ export const Contact: React.FC<ContactProps> = ({ selectedService = "" }) => {
                             className="mt-1 w-4 h-4 rounded text-indigo-600 focus:ring-indigo-500 border-slate-300 dark:border-white/20"
                           />
                           <span className="text-xs text-muted-foreground leading-relaxed">
-                            I consent to having an IncarnetiX systems architect review this information and contact me regarding our business automation architecture under NDA.
+                            I consent to having the IncarnetiX team review this information and contact me regarding my inquiry.
                           </span>
                         </label>
                         {errors.consent && (
@@ -757,32 +759,34 @@ export const Contact: React.FC<ContactProps> = ({ selectedService = "" }) => {
                     )}
 
                     {currentStep < 3 ? (
-                      <button
+                      <CircularFillButton
                         type="button"
+                        variant="primary"
                         onClick={handleNextStep}
-                        className="inline-flex items-center gap-2 px-6 py-3 rounded-xl text-xs sm:text-sm font-semibold text-white bg-indigo-600 hover:bg-indigo-500 shadow-sm transition-all duration-200"
+                        className="px-6 py-3 text-xs sm:text-sm font-semibold"
                       >
                         <span>Continue</span>
                         <ArrowRight className="w-4 h-4" />
-                      </button>
+                      </CircularFillButton>
                     ) : (
-                      <button
+                      <CircularFillButton
                         type="submit"
+                        variant="primary"
                         disabled={isSubmitting}
-                        className="inline-flex items-center gap-2 px-6 py-3 rounded-xl text-xs sm:text-sm font-semibold text-white bg-gradient-to-r from-indigo-600 via-indigo-500 to-cyan-500 hover:from-indigo-500 hover:to-cyan-400 shadow-glow disabled:opacity-60 transition-all duration-200"
+                        className="px-6 py-3 text-xs sm:text-sm font-semibold disabled:opacity-60"
                       >
                         {isSubmitting ? (
                           <>
                             <div className="w-4 h-4 border-2 border-white/30 border-t-white rounded-full animate-spin" />
-                            <span>Encrypting & Dispatching...</span>
+                            <span>Sending Request...</span>
                           </>
                         ) : (
                           <>
                             <Send className="w-4 h-4" />
-                            <span>Transmit Consultation Request</span>
+                            <span>Send Consultation Request</span>
                           </>
                         )}
-                      </button>
+                      </CircularFillButton>
                     )}
                   </div>
                 </form>

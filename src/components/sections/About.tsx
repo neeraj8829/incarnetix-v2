@@ -1,5 +1,5 @@
 import React from "react";
-import { Building2, Globe2, Layers, Sparkles } from "lucide-react";
+import { Building2, Globe2, Layers } from "lucide-react";
 import { Card } from "@/components/ui/card-system";
 
 const highlights = [
@@ -22,21 +22,17 @@ const highlights = [
 
 export const About: React.FC = () => {
   return (
-    <section id="about" className="py-20 lg:py-28 relative overflow-hidden">
-      <div className="aurora-indigo top-1/4 right-0 w-80 h-80 -z-10" />
-
+    <section id="about" className="py-14 lg:py-20 relative overflow-hidden">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-        <div className="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-12 items-center">
+        <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-12 items-center">
           {/* Left Column: Company Story & Mission Quote */}
-          <div className="lg:col-span-7 space-y-6">
+          <div className="lg:col-span-7 space-y-5">
             <div className="eyebrow">
-              <Sparkles className="w-4 h-4 text-cyan-600 dark:text-cyan-400" />
               <span>About IncarnetiX</span>
             </div>
 
             <h2 className="text-foreground tracking-tight">
-              Simplifying How <br />
-              <span className="text-gradient-indigo">Businesses Operate</span>
+              Simplifying How Businesses Operate
             </h2>
 
             <p className="text-base sm:text-lg text-muted-foreground leading-relaxed">

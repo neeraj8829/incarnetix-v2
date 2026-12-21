@@ -94,7 +94,7 @@ export const StatsBand: React.FC = () => {
   return (
     <section
       ref={sectionRef}
-      className="py-14 border-y border-slate-200 dark:border-white/10 section-alt relative overflow-hidden"
+      className="py-10 border-y border-slate-200 dark:border-white/10 section-alt relative overflow-hidden"
     >
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <CardGroup className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6">
@@ -107,12 +107,16 @@ export const StatsBand: React.FC = () => {
                 variant="metric"
                 glowColor="indigo"
                 borderBeam
-                className="p-6 flex flex-col justify-between group hover:-translate-y-1 transition-all"
+                className="p-6 flex flex-col justify-between group hover:-translate-y-1.5 transition-transform duration-500 ease-out"
               >
                 <div>
                   <div className="flex items-center justify-between mb-4">
-                    <div className="p-2.5 rounded-xl bg-indigo-500/10 text-indigo-600 dark:text-indigo-400 group-hover:bg-indigo-600 group-hover:text-white transition-colors shadow-sm">
-                      <Icon className="w-5 h-5" />
+                    <div className="relative flex size-10 items-center justify-center overflow-hidden rounded-xl bg-indigo-500/10 text-indigo-600 dark:text-indigo-400 transition-[transform,color,box-shadow] duration-700 ease-out group-hover:scale-105 group-hover:text-white group-hover:shadow-md shadow-sm">
+                      <span
+                        className="pointer-events-none absolute left-1/2 top-1/2 w-[145%] pb-[145%] -translate-x-1/2 -translate-y-1/2 rounded-full bg-indigo-600 scale-0 transition-transform duration-700 ease-out group-hover:scale-100"
+                        aria-hidden="true"
+                      />
+                      <Icon className="relative z-10 w-5 h-5 transition-transform duration-700 ease-out group-hover:scale-110" />
                     </div>
                     <span className="text-[10px] font-mono uppercase tracking-widest text-muted-foreground font-semibold">
                       Included

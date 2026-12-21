@@ -1,0 +1,50 @@
+# IncarnetiX Tech Pvt. Ltd.
+
+> One Platform. Complete Business Automation. IncarnetiX Tech Pvt. Ltd. is a New Delhi, India-based business automation and software integration company serving startups, SMEs, and enterprises across India and globally.
+
+## About IncarnetiX
+Founded in 2024 in New Delhi, India, IncarnetiX Tech helps businesses connect their existing software tools—sales, billing, HR, messaging, and AI assistants—into one unified workflow so teams eliminate manual data entry and scale without friction.
+
+## Core Services
+- [Business Automation](https://incarnetix.com/#Business%20Automation): Connect sales, billing, and customer tools so teams spend less time entering the same information twice.
+- [AI Tools Integration](https://incarnetix.com/#AI%20Tools%20Integration): Use AI to answer common customer questions, pull details from documents, and route requests to the right team.
+- [Custom Software Development](https://incarnetix.com/#Custom%20Software%20Development): Build software around how your team works, including customer portals, internal dashboards, and approval tools.
+- [Process Automation](https://incarnetix.com/#Process%20Automation): Automate repetitive steps like sending reminders, routing approvals, and updating records.
+- [Digital Transformation](https://incarnetix.com/#Digital%20Transformation): Move scattered spreadsheets and manual processes into shared, connected tools.
+- [Software Implementation](https://incarnetix.com/#Software%20Implementation): Set up new software, connect it to existing tools, and help teams get started.
+- [Software Migration](https://incarnetix.com/#Software%20Migration): Move customer records, files, and business data safely to a new system.
+- [Software Training](https://incarnetix.com/#Software%20Training): Hands-on training sessions and practical guides for everyday team tasks.
+- [Software Support](https://incarnetix.com/#Software%20Support): Ongoing checks, maintenance, and responsive help when software breaks.
+
+## Supported Software & Integrations
+- CRM & Sales: Kommo, Pipedrive, Freshworks
+- ERP & Billing: Marg ERP, Merci Global ERP
+- HR & Payroll: HrOne, GreytHR
+- Messaging & Cloud Calling: Wazzup24 (WhatsApp & Telegram), MyOperator, ChatApp
+- Productivity & Marketing: Taskopad, Task Tracker Suite, Buildscale
+
+## Delivery Process
+1. **Discover & Map (Week 1):** Review current workflows, manual bottlenecks, and existing software tools.
+2. **Design & Plan (Week 2–3):** Map how tools share information, set up permissions, and prepare a safe transition plan.
+3. **Build & Connect (Week 3–6):** Connect software, configure automations and AI assistants, and test thoroughly before launch.
+4. **Adopt & Support (Ongoing):** Hands-on team training, guided go-live, and 24/7 support.
+
+## Key Pages
+- [Home](https://incarnetix.com/)
+- [About IncarnetiX](https://incarnetix.com/#about)
+- [Services](https://incarnetix.com/#services)
+- [Integrations](https://incarnetix.com/#integrations)
+- [How We Work](https://incarnetix.com/#process)
+- [FAQ](https://incarnetix.com/#faq)
+- [Contact](https://incarnetix.com/#contact)
+- [Privacy Policy](https://incarnetix.com/privacy/policy)
+- [Terms & Conditions](https://incarnetix.com/privacy/terms)
+
+## Contact & Location
+- **Company:** IncarnetiX Tech Pvt. Ltd.
+- **Headquarters:** New Delhi, India
+- **Service Area:** New Delhi, India, and Worldwide
+- **Email:** hey@incarnetix.com
+- **Telephone:** 011-40536509
+- **Mobile / WhatsApp:** +91-9773880816
+- **Business Hours:** Monday – Friday, 10:00 AM – 6:00 PM IST

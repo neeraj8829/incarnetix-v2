@@ -54,16 +54,16 @@ const faqsList: FAQItem[] = [
 
 export const FAQ: React.FC = () => {
   return (
-    <section id="faq" className="py-20 lg:py-32 relative overflow-hidden">
+    <section id="faq" className="py-14 lg:py-20 relative overflow-hidden">
       <div className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
         {/* Section Heading */}
-        <div className="text-center mb-16">
+        <div className="text-center mb-10 sm:mb-12">
           <div className="eyebrow mb-3 justify-center">
             <HelpCircle className="w-4 h-4 text-cyan-600 dark:text-cyan-400" />
             <span>Got Questions?</span>
           </div>
           <h2 className="text-foreground tracking-tight">
-            Frequently Asked <span className="text-gradient-indigo">Questions</span>
+            Frequently Asked Questions
           </h2>
           <p className="text-base sm:text-lg text-muted-foreground mt-4 leading-relaxed">
             Everything you need to know about our business automation platform, integration approach, and onboarding process.

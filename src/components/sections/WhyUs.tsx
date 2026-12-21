@@ -100,17 +100,16 @@ export const WhyUs: React.FC = () => {
   const ActiveIcon = activeDiff.icon;
 
   return (
-    <section id="why-us" className="py-20 lg:py-32 relative overflow-hidden">
+    <section id="why-us" className="py-14 lg:py-20 relative overflow-hidden">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         {/* Section Header */}
-        <div className="text-center max-w-3xl mx-auto mb-16 sm:mb-20">
+        <div className="text-center max-w-3xl mx-auto mb-10 sm:mb-12">
           <div className="eyebrow mb-3 justify-center">
             <TrendingUp className="w-4 h-4 text-cyan-600 dark:text-cyan-400" />
             <span>The IncarnetiX Advantage</span>
           </div>
           <h2 className="text-foreground tracking-tight">
-            Engineered to Solve <br />
-            <span className="text-gradient-indigo">The Multi-Software Chaos</span>
+            Engineered to Solve Multi-Software Chaos
           </h2>
           <p className="text-base sm:text-lg text-muted-foreground mt-4 leading-relaxed">
             Explore what sets our approach apart. Select any feature to see how it helps your team work faster and safer.

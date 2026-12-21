@@ -2,6 +2,7 @@ import React from "react";
 import { Link, useLocation } from "react-router-dom";
 import { ArrowUp, Instagram, Linkedin, Facebook, Mail, Phone, MapPin } from "lucide-react";
 import { smoothScrollTo } from "@/lib/scroll-utils";
+import { CircularFillLink } from "@/components/ui/circular-button";
 import logo from "@/assets/logo.png";
 
 // Custom X (Twitter) Icon
@@ -103,20 +104,21 @@ export const Footer: React.FC = () => {
             </div>
 
             {/* Social Icons */}
-            <div className="flex items-center gap-2 pt-2">
+            <div className="flex items-center gap-2.5 pt-2">
               {socialLinks.map((soc) => {
                 const Icon = soc.icon;
                 return (
-                  <a
+                  <CircularFillLink
                     key={soc.name}
                     href={soc.href}
                     target="_blank"
                     rel="noopener noreferrer"
-                    className="w-9 h-9 rounded-xl bg-white/5 border border-white/10 flex items-center justify-center text-slate-400 hover:text-white hover:bg-indigo-600 hover:border-indigo-500 transition-all duration-200"
+                    variant="primary"
+                    className="w-10 h-10 p-0 rounded-xl bg-white/5 border-white/10 text-slate-400 hover:text-white"
                     aria-label={`Follow IncarnetiX on ${soc.name}`}
                   >
                     <Icon className="w-4 h-4" />
-                  </a>
+                  </CircularFillLink>
                 );
               })}
             </div>

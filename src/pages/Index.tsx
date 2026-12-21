@@ -18,10 +18,17 @@ import WhatsAppIcon from "@/components/ui/whatsapp-icon";
 import { SmoothScroll } from "@/components/smooth-scroll";
 import { smoothScrollTo } from "@/lib/scroll-utils";
 import { CircleMaskTransition } from "@/components/ui/circle-mask-transition";
-import { ScrubbedParagraph } from "@/components/ui/scrubbed-text";
 import { CustomCursor } from "@/components/ui/custom-cursor";
+import { useSeo } from "@/hooks/use-seo";
 
 export const Index: React.FC = () => {
+  useSeo({
+    title: "IncarnetiX Tech | One Platform, Complete Business Automation",
+    description:
+      "IncarnetiX Tech Pvt. Ltd. is a New Delhi, India-based business automation and software integration company. Connect sales, billing, HR, and AI tools into one unified platform.",
+    canonicalPath: "/",
+  });
+
   const [selectedService, setSelectedService] = useState<string>("Business Automation");
   const [isPopupOpen, setIsPopupOpen] = useState<boolean>(false);
 
@@ -81,21 +88,10 @@ export const Index: React.FC = () => {
           <IntegrationsMarquee />
         </CircleMaskTransition>
 
-        {/* 4. Complete 9 Services Grid */}
+        {/* 5. Complete 9 Services Grid */}
         <Services onSelectService={(srv) => setSelectedService(srv)} />
 
-        {/* Narrative Scroll-Scrubbed Text Bridge */}
-        <section className="py-16 sm:py-20 px-4 sm:px-6 lg:px-8 border-y border-slate-200/60 dark:border-white/5 section-alt relative overflow-hidden">
-          <div className="max-w-4xl mx-auto text-center">
-            <span className="eyebrow mb-4 justify-center">The Automation Mandate</span>
-            <ScrubbedParagraph
-              text="From fragmented software silos to a unified autonomous operating system. We architect your data pipelines, eliminate manual bottlenecks, and empower your enterprise to execute at peak velocity."
-              className="text-xl sm:text-3xl font-heading font-semibold text-foreground tracking-tight leading-snug"
-            />
-          </div>
-        </section>
-
-        {/* 5. "How We Work" Numbered Methodology */}
+        {/* 6. "How We Work" Numbered Methodology */}
         <Process />
 
         {/* 6. Why IncarnetiX / Differentiators Bento Grid */}

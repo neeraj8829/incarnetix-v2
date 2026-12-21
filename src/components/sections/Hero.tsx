@@ -39,7 +39,7 @@ export const Hero: React.FC = () => {
   return (
     <section
       id="home"
-      className="relative min-h-[95vh] flex items-center justify-center pt-28 pb-16 lg:pt-36 lg:pb-24 overflow-hidden"
+      className="relative flex items-center justify-center pt-24 pb-12 lg:pt-28 lg:pb-16 overflow-hidden"
     >
       {/* Layer 1: Ambient Dot Wave & Aurora Mesh (Parallax Speed: 0.15) */}
       <motion.div
@@ -64,15 +64,14 @@ export const Hero: React.FC = () => {
 
       {/* Layer 3: Foreground Content & Mockup (Parallax Speed: 0.85 + Mouse Follow) */}
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10 w-full">
-        <div className="flex flex-col items-center text-center max-w-4xl mx-auto mb-12 sm:mb-16">
+        <div className="flex flex-col items-center text-center max-w-4xl mx-auto mb-8 sm:mb-12">
           {/* Eyebrow badge */}
           <motion.div
             initial={{ opacity: 0, scale: 0.9 }}
             animate={{ opacity: 1, scale: 1 }}
             transition={{ duration: 0.5, ease: [0.22, 1, 0.36, 1] }}
-            className="inline-flex items-center gap-2 px-4 py-1.5 rounded-full border border-indigo-500/30 bg-indigo-500/10 text-indigo-600 dark:text-indigo-400 text-xs font-mono uppercase tracking-wider mb-6 animate-pulse-glow"
+            className="inline-flex items-center gap-2 px-3.5 py-1 rounded-full border border-indigo-500/25 bg-indigo-500/8 text-indigo-600 dark:text-indigo-400 text-xs font-mono uppercase tracking-wider mb-5"
           >
-            <Sparkles className="w-3.5 h-3.5 text-cyan-500 dark:text-cyan-400" />
             <span>The Incarnation of Business Automation</span>
           </motion.div>
 
