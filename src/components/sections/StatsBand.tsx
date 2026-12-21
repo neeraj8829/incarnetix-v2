@@ -42,7 +42,7 @@ const stats: StatItem[] = [
   },
   {
     id: "stat-4",
-    value: 13,
+    value: 16,
     suffix: "+",
     label: "Tool Integrations",
     sublabel: "Sales, billing, HR & messaging apps",

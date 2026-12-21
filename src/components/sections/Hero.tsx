@@ -359,7 +359,7 @@ export const Hero: React.FC = () => {
             <div className="mt-4 pt-4 border-t border-slate-200 dark:border-white/10 grid grid-cols-2 sm:grid-cols-4 gap-4 text-center">
               <div>
                 <div className="text-xs text-muted-foreground">Platforms Unified</div>
-                <div className="text-lg font-bold font-heading text-foreground">13+ Systems</div>
+                <div className="text-lg font-bold font-heading text-foreground">16+ Systems</div>
               </div>
               <div>
                 <div className="text-xs text-muted-foreground">How It Works</div>
