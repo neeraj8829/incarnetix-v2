@@ -141,30 +141,30 @@
     @apply text-xs uppercase font-mono font-semibold tracking-[0.16em] text-indigo-600 dark:text-indigo-400 inline-flex items-center gap-2;
   }
 
-  /* Text Gradients */
+  /* Text Gradients (Matches Logo: Cyan -> Royal Indigo -> Violet/Magenta) */
   .text-gradient-indigo {
-    background: linear-gradient(135deg, #4338ca 0%, #6366f1 50%, #0284c7 100%);
+    background: linear-gradient(135deg, #0284c7 0%, #4f46e5 50%, #c026d3 100%);
     -webkit-background-clip: text;
     -webkit-text-fill-color: transparent;
     background-clip: text;
   }
 
   .dark .text-gradient-indigo {
-    background: linear-gradient(135deg, #a5b4fc 0%, #6366f1 50%, #38bdf8 100%);
+    background: linear-gradient(135deg, #38bdf8 0%, #818cf8 50%, #e879f9 100%);
     -webkit-background-clip: text;
     -webkit-text-fill-color: transparent;
     background-clip: text;
   }
 
   .text-gradient-cyan {
-    background: linear-gradient(135deg, #0284c7 0%, #6366f1 100%);
+    background: linear-gradient(135deg, #0284c7 0%, #6366f1 55%, #a855f7 100%);
     -webkit-background-clip: text;
     -webkit-text-fill-color: transparent;
     background-clip: text;
   }
 
   .dark .text-gradient-cyan {
-    background: linear-gradient(135deg, #38bdf8 0%, #818cf8 100%);
+    background: linear-gradient(135deg, #38bdf8 0%, #818cf8 55%, #d946ef 100%);
     -webkit-background-clip: text;
     -webkit-text-fill-color: transparent;
     background-clip: text;

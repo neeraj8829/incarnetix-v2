@@ -1,7 +1,6 @@
 import React, { useEffect, useRef, useState } from "react";
 import { TrendingUp, ShieldCheck, Clock, Layers } from "lucide-react";
 import { Card, CardGroup } from "@/components/ui/card-system";
-import { RadialProgressRing } from "@/components/ui/radial-progress-ring";
 
 interface StatItem {
   id: string;
@@ -16,10 +15,10 @@ interface StatItem {
 const stats: StatItem[] = [
   {
     id: "stat-1",
-    value: 99,
-    suffix: "%",
-    label: "Efficiency Rate",
-    sublabel: "Across automated business workflows",
+    value: 4,
+    suffix: " Steps",
+    label: "Guided Delivery",
+    sublabel: "Discover, plan, connect, and support",
     icon: TrendingUp,
     sparkline: "sparkline",
   },
@@ -28,7 +27,7 @@ const stats: StatItem[] = [
     value: 1,
     suffix: "",
     label: "Unified Platform",
-    sublabel: "Eliminating multi-software silos",
+    sublabel: "All your business tools working together",
     icon: Layers,
     sparkline: "ring",
   },
@@ -37,7 +36,7 @@ const stats: StatItem[] = [
     value: 24,
     suffix: "/7",
     label: "Continuous Support",
-    sublabel: "Dedicated architecture monitoring",
+    sublabel: "Dedicated help whenever your team needs it",
     icon: Clock,
     sparkline: "wave",
   },
@@ -45,8 +44,8 @@ const stats: StatItem[] = [
     id: "stat-4",
     value: 16,
     suffix: "+",
-    label: "Core Integrations",
-    sublabel: "Enterprise CRM, ERP & HR systems",
+    label: "Tool Integrations",
+    sublabel: "Sales, billing, HR & messaging apps",
     icon: ShieldCheck,
     sparkline: "bars",
   },
@@ -95,7 +94,7 @@ export const StatsBand: React.FC = () => {
   return (
     <section
       ref={sectionRef}
-      className="py-14 border-y border-slate-200 dark:border-white/10 section-alt relative overflow-hidden"
+      className="py-10 border-y border-slate-200 dark:border-white/10 section-alt relative overflow-hidden"
     >
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <CardGroup className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6">
@@ -108,20 +107,20 @@ export const StatsBand: React.FC = () => {
                 variant="metric"
                 glowColor="indigo"
                 borderBeam
-                className="p-6 flex flex-col justify-between group hover:-translate-y-1 transition-all"
+                className="p-6 flex flex-col justify-between group hover:-translate-y-1.5 transition-transform duration-500 ease-out"
               >
                 <div>
                   <div className="flex items-center justify-between mb-4">
-                    <div className="p-2.5 rounded-xl bg-indigo-500/10 text-indigo-600 dark:text-indigo-400 group-hover:bg-indigo-600 group-hover:text-white transition-colors shadow-sm">
-                      <Icon className="w-5 h-5" />
+                    <div className="relative flex size-10 items-center justify-center overflow-hidden rounded-xl bg-indigo-500/10 text-indigo-600 dark:text-indigo-400 transition-[transform,color,box-shadow] duration-700 ease-out group-hover:scale-105 group-hover:text-white group-hover:shadow-md shadow-sm">
+                      <span
+                        className="pointer-events-none absolute left-1/2 top-1/2 w-[145%] pb-[145%] -translate-x-1/2 -translate-y-1/2 rounded-full bg-indigo-600 scale-0 transition-transform duration-700 ease-out group-hover:scale-100"
+                        aria-hidden="true"
+                      />
+                      <Icon className="relative z-10 w-5 h-5 transition-transform duration-700 ease-out group-hover:scale-110" />
                     </div>
-                    {stat.id === "stat-1" ? (
-                      <RadialProgressRing value={99} size={48} strokeWidth={4} suffix="%" />
-                    ) : (
-                      <span className="text-[10px] font-mono uppercase tracking-widest text-muted-foreground font-semibold">
-                        Verified
-                      </span>
-                    )}
+                    <span className="text-[10px] font-mono uppercase tracking-widest text-muted-foreground font-semibold">
+                      Included
+                    </span>
                   </div>
 
                   <div className="flex items-baseline gap-1">
@@ -194,7 +193,7 @@ export const StatsBand: React.FC = () => {
                   )}
 
                   <span className="text-[10px] font-mono text-muted-foreground uppercase">
-                    Platform Metric
+                    Key Benefit
                   </span>
                 </div>
               </Card>

@@ -39,7 +39,7 @@ export const Hero: React.FC = () => {
   return (
     <section
       id="home"
-      className="relative min-h-[95vh] flex items-center justify-center pt-28 pb-16 lg:pt-36 lg:pb-24 overflow-hidden"
+      className="relative flex items-center justify-center pt-24 pb-12 lg:pt-28 lg:pb-16 overflow-hidden"
     >
       {/* Layer 1: Ambient Dot Wave & Aurora Mesh (Parallax Speed: 0.15) */}
       <motion.div
@@ -64,15 +64,14 @@ export const Hero: React.FC = () => {
 
       {/* Layer 3: Foreground Content & Mockup (Parallax Speed: 0.85 + Mouse Follow) */}
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10 w-full">
-        <div className="flex flex-col items-center text-center max-w-4xl mx-auto mb-12 sm:mb-16">
+        <div className="flex flex-col items-center text-center max-w-4xl mx-auto mb-8 sm:mb-12">
           {/* Eyebrow badge */}
           <motion.div
             initial={{ opacity: 0, scale: 0.9 }}
             animate={{ opacity: 1, scale: 1 }}
             transition={{ duration: 0.5, ease: [0.22, 1, 0.36, 1] }}
-            className="inline-flex items-center gap-2 px-4 py-1.5 rounded-full border border-indigo-500/30 bg-indigo-500/10 text-indigo-600 dark:text-indigo-400 text-xs font-mono uppercase tracking-wider mb-6 animate-pulse-glow"
+            className="inline-flex items-center gap-2 px-3.5 py-1 rounded-full border border-indigo-500/25 bg-indigo-500/8 text-indigo-600 dark:text-indigo-400 text-xs font-mono uppercase tracking-wider mb-5"
           >
-            <Sparkles className="w-3.5 h-3.5 text-cyan-500 dark:text-cyan-400" />
             <span>The Incarnation of Business Automation</span>
           </motion.div>
 
@@ -95,7 +94,7 @@ export const Hero: React.FC = () => {
             transition={{ duration: 0.6, delay: 0.25, ease: [0.22, 1, 0.36, 1] }}
             className="text-base sm:text-xl text-muted-foreground max-w-2xl leading-relaxed mb-8"
           >
-            Revolutionize how your enterprise operates by unifying CRM, ERP, HRMS, and AI workflows into a single synchronized platform. Eliminate manual bottlenecks and scale without friction.
+            Revolutionize how your business operates by connecting your sales, billing, HR, and AI tools into one unified platform. Eliminate manual bottlenecks and scale without friction.
           </motion.p>
 
           {/* Signature Circular Fill CTAs */}
@@ -119,7 +118,7 @@ export const Hero: React.FC = () => {
               onClick={() => scrollTo("services")}
               className="w-full sm:w-auto px-8 py-4 text-base"
             >
-              <span>Explore 9 Services</span>
+              <span>Explore Our Services</span>
             </CircularFillButton>
           </motion.div>
 
@@ -132,7 +131,7 @@ export const Hero: React.FC = () => {
           >
             <span className="flex items-center gap-1.5">
               <ShieldCheck className="w-4 h-4 text-emerald-500 dark:text-emerald-400" />
-              Zero-Downtime Migration
+              Smooth Migration
             </span>
             <span className="flex items-center gap-1.5">
               <Zap className="w-4 h-4 text-cyan-600 dark:text-cyan-400" />
@@ -170,7 +169,7 @@ export const Hero: React.FC = () => {
                 <div className="w-3 h-3 rounded-full bg-amber-500/80" />
                 <div className="w-3 h-3 rounded-full bg-emerald-500/80" />
                 <span className="ml-2 font-mono text-muted-foreground hidden sm:inline">
-                  incarnetix-orchestrator.engine // active-stream
+                  IncarnetiX Workflow Overview
                 </span>
               </div>
 
@@ -186,7 +185,7 @@ export const Hero: React.FC = () => {
                   }`}
                 >
                   <Layers className="w-3 h-3" />
-                  <span>Workflow Nodes</span>
+                  <span>Workflow View</span>
                 </button>
                 <button
                   type="button"
@@ -198,7 +197,7 @@ export const Hero: React.FC = () => {
                   }`}
                 >
                   <CircleDot className="w-3 h-3" />
-                  <span>Orbit Ring</span>
+                  <span>Ecosystem View</span>
                 </button>
               </div>
 
@@ -208,7 +207,7 @@ export const Hero: React.FC = () => {
                   Live Sync
                 </span>
                 <span className="font-mono text-muted-foreground text-[11px] hidden md:inline">
-                  Latency: 14ms
+                  Connected
                 </span>
               </div>
             </div>
@@ -273,7 +272,7 @@ export const Hero: React.FC = () => {
                           <Database className="w-5 h-5" />
                         </div>
                         <div className="text-left">
-                          <div className="text-xs font-mono text-muted-foreground uppercase">Source Ingestion</div>
+                          <div className="text-xs font-mono text-muted-foreground uppercase">Sales & Leads</div>
                           <div className="text-sm font-semibold font-heading text-foreground">CRM & Lead Pipeline</div>
                           <div className="text-[11px] text-emerald-600 dark:text-emerald-400 font-mono mt-0.5">Kommo / Pipedrive</div>
                         </div>
@@ -286,8 +285,8 @@ export const Hero: React.FC = () => {
                           <Network className="w-5 h-5" />
                         </div>
                         <div className="text-left">
-                          <div className="text-xs font-mono text-muted-foreground uppercase">Omnichannel Hub</div>
-                          <div className="text-sm font-semibold font-heading text-foreground">WhatsApp & VoIP Calls</div>
+                          <div className="text-xs font-mono text-muted-foreground uppercase">Messaging & Calls</div>
+                          <div className="text-sm font-semibold font-heading text-foreground">WhatsApp & Cloud Calls</div>
                           <div className="text-[11px] text-cyan-600 dark:text-cyan-400 font-mono mt-0.5">Wazzup24 / MyOperator</div>
                         </div>
                       </div>
@@ -308,14 +307,14 @@ export const Hero: React.FC = () => {
                       <div className="absolute inset-0 rounded-2xl bg-indigo-500/30 blur-md -z-10 animate-ping opacity-30" />
                     </div>
                     <h4 className="font-heading font-bold text-base text-foreground text-center">
-                      IncarnetiX Engine
+                      IncarnetiX Platform
                     </h4>
                     <p className="text-xs text-muted-foreground text-center mt-1">
-                      Rule Engine · AI Dispatch · Real-Time Sync
+                      Smart Routing · AI Assistance · Real-Time Sync
                     </p>
                     <div className="w-full mt-4 pt-3 border-t border-slate-200 dark:border-indigo-500/20 flex items-center justify-between text-[11px] font-mono text-indigo-600 dark:text-indigo-300">
-                      <span>99.9% Efficiency</span>
-                      <span className="text-emerald-600 dark:text-emerald-400">0 Errors</span>
+                      <span>Automated Sync</span>
+                      <span className="text-emerald-600 dark:text-emerald-400">Built-in Checks</span>
                     </div>
                   </div>
 
@@ -327,9 +326,9 @@ export const Hero: React.FC = () => {
                           <Bot className="w-5 h-5" />
                         </div>
                         <div className="text-left">
-                          <div className="text-xs font-mono text-muted-foreground uppercase">AI Copilot</div>
-                          <div className="text-sm font-semibold font-heading text-foreground">Autonomous Workflows</div>
-                          <div className="text-[11px] text-violet-600 dark:text-violet-400 font-mono mt-0.5">Custom LLM Agents</div>
+                          <div className="text-xs font-mono text-muted-foreground uppercase">AI Assistant</div>
+                          <div className="text-sm font-semibold font-heading text-foreground">Smart Workflows</div>
+                          <div className="text-[11px] text-violet-600 dark:text-violet-400 font-mono mt-0.5">Tailored AI Tools</div>
                         </div>
                       </div>
                     </div>
@@ -340,7 +339,7 @@ export const Hero: React.FC = () => {
                           <Zap className="w-5 h-5" />
                         </div>
                         <div className="text-left">
-                          <div className="text-xs font-mono text-muted-foreground uppercase">ERP & Compliance</div>
+                          <div className="text-xs font-mono text-muted-foreground uppercase">Billing & HR</div>
                           <div className="text-sm font-semibold font-heading text-foreground">Billing & Attendance</div>
                           <div className="text-[11px] text-emerald-600 dark:text-emerald-400 font-mono mt-0.5">Marg / HrOne / greytHR</div>
                         </div>
@@ -363,16 +362,16 @@ export const Hero: React.FC = () => {
                 <div className="text-lg font-bold font-heading text-foreground">16+ Systems</div>
               </div>
               <div>
-                <div className="text-xs text-muted-foreground">Execution Model</div>
-                <div className="text-lg font-bold font-heading text-gradient-indigo">Event-Driven</div>
+                <div className="text-xs text-muted-foreground">How It Works</div>
+                <div className="text-lg font-bold font-heading text-gradient-indigo">Automated</div>
               </div>
               <div>
                 <div className="text-xs text-muted-foreground">Team Support</div>
-                <div className="text-lg font-bold font-heading text-foreground">24/7 Monitored</div>
+                <div className="text-lg font-bold font-heading text-foreground">24/7 Available</div>
               </div>
               <div>
-                <div className="text-xs text-muted-foreground">Architecture</div>
-                <div className="text-lg font-bold font-heading text-emerald-600 dark:text-emerald-400">Enterprise Ready</div>
+                <div className="text-xs text-muted-foreground">Setup</div>
+                <div className="text-lg font-bold font-heading text-emerald-600 dark:text-emerald-400">Business Ready</div>
               </div>
             </div>
           </div>

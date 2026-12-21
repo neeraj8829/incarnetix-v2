@@ -18,6 +18,7 @@ import {
 } from "lucide-react";
 import { sendContactEmail } from "@/services/emailService";
 import { ContactFormData } from "@/types/email";
+import { CircularFillButton } from "@/components/ui/circular-button";
 
 interface ContactProps {
   selectedService?: string;
@@ -35,20 +36,6 @@ const allServices = [
   "Software Support",
 ];
 
-const budgetTiers = [
-  { id: "growth", label: "Seed / Growth" },
-  { id: "mid", label: "Mid-Market" },
-  { id: "enterprise", label: "Enterprise Tier" },
-  { id: "evaluating", label: "To Be Determined" },
-];
-
-const timelineOptions = [
-  { id: "immediate", label: "Immediate (< 1 mo)" },
-  { id: "short", label: "1 - 3 Months" },
-  { id: "medium", label: "3 - 6 Months" },
-  { id: "exploring", label: "Exploring" },
-];
-
 export const Contact: React.FC<ContactProps> = ({ selectedService = "" }) => {
   // Step Management: 1, 2, 3
   const [currentStep, setCurrentStep] = useState<number>(1);
@@ -61,8 +48,6 @@ export const Contact: React.FC<ContactProps> = ({ selectedService = "" }) => {
     company: "",
     phone: "",
     services: [selectedService || "Business Automation"],
-    budget: "mid",
-    timeline: "short",
     message: "",
     projectLink: "",
     consent: false,
@@ -249,7 +234,7 @@ export const Contact: React.FC<ContactProps> = ({ selectedService = "" }) => {
       name: formData.name.trim(),
       email: formData.email.trim(),
       phone: formData.phone.trim() || undefined,
-      service: `${formData.services.join(", ")} [Budget: ${formData.budget}, Timeline: ${formData.timeline}]`,
+      service: formData.services.join(", "),
       message: `${formData.message.trim()}\n\nCompany: ${formData.company.trim()}\nStack/Link: ${formData.projectLink.trim() || "N/A"}`,
     };
 
@@ -270,21 +255,20 @@ export const Contact: React.FC<ContactProps> = ({ selectedService = "" }) => {
   return (
     <section
       id="contact"
-      className="py-20 lg:py-32 relative overflow-hidden section-alt border-t border-slate-200 dark:border-white/10"
+      className="py-14 lg:py-20 relative overflow-hidden section-alt border-t border-slate-200 dark:border-white/10"
     >
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         {/* Section Heading */}
-        <div className="text-center max-w-3xl mx-auto mb-16 sm:mb-20">
+        <div className="text-center max-w-3xl mx-auto mb-10 sm:mb-12">
           <div className="eyebrow mb-3 justify-center">
             <Mail className="w-4 h-4 text-indigo-600 dark:text-indigo-400" />
-            <span>Consultation & Architecture</span>
+            <span>Get in Touch</span>
           </div>
           <h2 className="text-foreground tracking-tight">
-            Let's Automate Your <br />
-            <span className="text-gradient-indigo">Business Operations</span>
+            Let&apos;s Automate Your Business Operations
           </h2>
           <p className="text-base sm:text-lg text-muted-foreground mt-4 leading-relaxed">
-            Eliminate operational bottlenecks, synchronize your multi-software stack, and scale without manual overhead. We review every architectural inquiry within 24 business hours.
+            Connect your tools, reduce manual work, and scale smoothly. We review every inquiry within 1 business day.
           </p>
         </div>
 
@@ -312,7 +296,7 @@ export const Contact: React.FC<ContactProps> = ({ selectedService = "" }) => {
                       <Mail className="w-5 h-5" />
                     </div>
                     <div className="min-w-0">
-                      <div className="text-[10px] font-mono uppercase text-muted-foreground">General & Technical Inquiries</div>
+                      <div className="text-[10px] font-mono uppercase text-muted-foreground">Email Us</div>
                       <a href="mailto:hey@incarnetix.com" className="text-sm font-semibold text-foreground hover:text-indigo-600 dark:hover:text-indigo-400 truncate block">
                         hey@incarnetix.com
                       </a>
@@ -340,15 +324,21 @@ export const Contact: React.FC<ContactProps> = ({ selectedService = "" }) => {
                       <Phone className="w-5 h-5" />
                     </div>
                     <div className="min-w-0">
-                      <div className="text-[10px] font-mono uppercase text-muted-foreground">Direct Dial & WhatsApp</div>
-                      <a href="tel:+919773880816" className="text-sm font-semibold text-foreground hover:text-emerald-600 dark:hover:text-emerald-400 truncate block">
-                        +91-9773880816
-                      </a>
+                      <div className="text-[10px] font-mono uppercase text-muted-foreground">Telephone &amp; Mobile</div>
+                      <div className="text-sm font-semibold text-foreground flex flex-wrap items-center gap-1.5">
+                        <a href="tel:01140536509" className="hover:text-emerald-600 dark:hover:text-emerald-400">
+                          011-40536509
+                        </a>
+                        <span className="text-muted-foreground">|</span>
+                        <a href="tel:+919773880816" className="hover:text-emerald-600 dark:hover:text-emerald-400">
+                          +91-9773880816
+                        </a>
+                      </div>
                     </div>
                   </div>
                   <button
                     type="button"
-                    onClick={() => handleCopy("+919773880816", "phone")}
+                    onClick={() => handleCopy("011-40536509 | +91-9773880816", "phone")}
                     className="p-2 rounded-xl bg-white dark:bg-slate-800 text-muted-foreground hover:text-foreground border border-slate-200 dark:border-white/10 shrink-0 transition-colors"
                     aria-label="Copy phone number"
                     title="Copy to clipboard"
@@ -370,13 +360,13 @@ export const Contact: React.FC<ContactProps> = ({ selectedService = "" }) => {
                     <div className="min-w-0">
                       <div className="text-[10px] font-mono uppercase text-muted-foreground">Headquarters Location</div>
                       <div className="text-sm font-semibold text-foreground truncate">
-                        New Delhi, India (Sector 17, Rohini)
+                        New Delhi, India
                       </div>
                     </div>
                   </div>
                   <button
                     type="button"
-                    onClick={() => handleCopy("Sector 17, Rohini, New Delhi 110089, India", "loc")}
+                    onClick={() => handleCopy("New Delhi, India", "loc")}
                     className="p-2 rounded-xl bg-white dark:bg-slate-800 text-muted-foreground hover:text-foreground border border-slate-200 dark:border-white/10 shrink-0 transition-colors"
                     aria-label="Copy location address"
                     title="Copy address"
@@ -397,59 +387,15 @@ export const Contact: React.FC<ContactProps> = ({ selectedService = "" }) => {
                 </div>
               )}
             </div>
-
-            {/* "What Happens Next" Mini Timeline */}
-            <div className="glass-card rounded-3xl p-6 sm:p-8 border border-slate-200 dark:border-white/10 shadow-card">
-              <h4 className="text-xs font-mono uppercase tracking-wider text-indigo-600 dark:text-indigo-400 font-semibold mb-4 flex items-center gap-2">
-                <Sparkles className="w-4 h-4" />
-                <span>What Happens Next</span>
-              </h4>
-
-              <div className="space-y-4 relative before:absolute before:left-3.5 before:top-2 before:bottom-2 before:w-0.5 before:bg-slate-200 dark:before:bg-white/10">
-                <div className="relative flex items-start gap-3 pl-1">
-                  <div className="w-6 h-6 rounded-full bg-indigo-600 text-white flex items-center justify-center text-xs font-bold shrink-0 shadow-sm z-10">
-                    1
-                  </div>
-                  <div>
-                    <h5 className="text-sm font-bold text-foreground">Diagnostic Review</h5>
-                    <p className="text-xs text-muted-foreground mt-0.5">
-                      Our New Delhi systems architect audits your stack & workflow goals within 24 hours.
-                    </p>
-                  </div>
-                </div>
-
-                <div className="relative flex items-start gap-3 pl-1">
-                  <div className="w-6 h-6 rounded-full bg-indigo-600 text-white flex items-center justify-center text-xs font-bold shrink-0 shadow-sm z-10">
-                    2
-                  </div>
-                  <div>
-                    <h5 className="text-sm font-bold text-foreground">Architecture Discovery Call</h5>
-                    <p className="text-xs text-muted-foreground mt-0.5">
-                      A focused 30-min strategy session to map data dependencies and calculate automation ROI.
-                    </p>
-                  </div>
-                </div>
-
-                <div className="relative flex items-start gap-3 pl-1">
-                  <div className="w-6 h-6 rounded-full bg-indigo-600 text-white flex items-center justify-center text-xs font-bold shrink-0 shadow-sm z-10">
-                    3
-                  </div>
-                  <div>
-                    <h5 className="text-sm font-bold text-foreground">Tailored Proposal & Blueprint</h5>
-                    <p className="text-xs text-muted-foreground mt-0.5">
-                      Receive an end-to-end integration diagram, timeline milestones, and fixed-cost quote.
-                    </p>
-                  </div>
-                </div>
-              </div>
-            </div>
           </div>
 
           {/* Right Column: Multi-Step Interactive Form (7 cols) */}
           <div className="lg:col-span-7">
             <div
-              className={`rounded-3xl glass-card p-6 sm:p-10 border border-slate-200 dark:border-white/10 shadow-2xl relative bg-white/95 dark:bg-slate-900/90 ${
-                shakeStep ? "animate-bounce" : ""
+              className={`rounded-3xl glass-card p-6 sm:p-10 border shadow-2xl relative bg-white/95 dark:bg-slate-900/90 transition-colors ${
+                shakeStep
+                  ? "border-rose-500/60 dark:border-rose-500/50"
+                  : "border-slate-200 dark:border-white/10"
               }`}
             >
               {/* If Success: Animated Confirmation State */}
@@ -468,8 +414,8 @@ export const Contact: React.FC<ContactProps> = ({ selectedService = "" }) => {
                     </h3>
                     <p className="text-sm text-muted-foreground max-w-md mx-auto mt-2 leading-relaxed">
                       We've logged your request for{" "}
-                      <strong className="text-foreground">{formData.services.join(", ")}</strong>. Our systems architecture team in New Delhi will review your specs and email you at{" "}
-                      <strong className="text-foreground">{formData.email}</strong> within 24 business hours.
+                      <strong className="text-foreground">{formData.services.join(", ")}</strong>. Our team in New Delhi will review your request and email you at{" "}
+                      <strong className="text-foreground">{formData.email}</strong> within 1 business day.
                     </p>
                   </div>
 
@@ -479,12 +425,8 @@ export const Contact: React.FC<ContactProps> = ({ selectedService = "" }) => {
                       <span className="text-foreground font-semibold">{formData.company}</span>
                     </div>
                     <div className="flex justify-between">
-                      <span>Scope:</span>
-                      <span className="text-foreground font-semibold">{formData.budget}</span>
-                    </div>
-                    <div className="flex justify-between">
-                      <span>Timeline:</span>
-                      <span className="text-foreground font-semibold">{formData.timeline}</span>
+                      <span>Services:</span>
+                      <span className="text-foreground font-semibold">{formData.services.join(", ")}</span>
                     </div>
                   </div>
 
@@ -499,8 +441,6 @@ export const Contact: React.FC<ContactProps> = ({ selectedService = "" }) => {
                         company: "",
                         phone: "",
                         services: ["Business Automation"],
-                        budget: "mid",
-                        timeline: "short",
                         message: "",
                         projectLink: "",
                         consent: false,
@@ -580,7 +520,7 @@ export const Contact: React.FC<ContactProps> = ({ selectedService = "" }) => {
                               setFormData((p) => ({ ...p, name: e.target.value }));
                               if (errors.name) setErrors((p) => ({ ...p, name: "" }));
                             }}
-                            placeholder="e.g. Rahul Sharma"
+                            placeholder="e.g. Ved Prakash"
                             className={`w-full pl-10 pr-4 py-3 rounded-xl bg-slate-50 dark:bg-slate-900 border text-sm text-foreground transition-colors focus:outline-none focus:ring-2 focus:ring-indigo-500 ${
                               errors.name
                                 ? "border-rose-500 focus:border-rose-500"
@@ -611,7 +551,7 @@ export const Contact: React.FC<ContactProps> = ({ selectedService = "" }) => {
                               setFormData((p) => ({ ...p, email: e.target.value }));
                               if (errors.email) setErrors((p) => ({ ...p, email: "" }));
                             }}
-                            placeholder="rahul@company.com"
+                            placeholder="e.g. ved@incarnetix.com"
                             className={`w-full pl-10 pr-4 py-3 rounded-xl bg-slate-50 dark:bg-slate-900 border text-sm text-foreground transition-colors focus:outline-none focus:ring-2 focus:ring-indigo-500 ${
                               errors.email
                                 ? "border-rose-500 focus:border-rose-500"
@@ -641,7 +581,7 @@ export const Contact: React.FC<ContactProps> = ({ selectedService = "" }) => {
                               setFormData((p) => ({ ...p, company: e.target.value }));
                               if (errors.company) setErrors((p) => ({ ...p, company: "" }));
                             }}
-                            placeholder="e.g. Acme Corp India"
+                            placeholder="e.g. IncarnetiX Tech Pvt Ltd"
                             className={`w-full pl-10 pr-4 py-3 rounded-xl bg-slate-50 dark:bg-slate-900 border text-sm text-foreground transition-colors focus:outline-none focus:ring-2 focus:ring-indigo-500 ${
                               errors.company
                                 ? "border-rose-500 focus:border-rose-500"
@@ -671,7 +611,7 @@ export const Contact: React.FC<ContactProps> = ({ selectedService = "" }) => {
                               setFormData((p) => ({ ...p, phone: e.target.value }));
                               if (errors.phone) setErrors((p) => ({ ...p, phone: "" }));
                             }}
-                            placeholder="+91-9876543210"
+                            placeholder="e.g. +91-9773880816"
                             className={`w-full pl-10 pr-4 py-3 rounded-xl bg-slate-50 dark:bg-slate-900 border text-sm text-foreground transition-colors focus:outline-none focus:ring-2 focus:ring-indigo-500 ${
                               errors.phone
                                 ? "border-rose-500 focus:border-rose-500"
@@ -722,52 +662,6 @@ export const Contact: React.FC<ContactProps> = ({ selectedService = "" }) => {
                         {errors.services && (
                           <p className="text-[11px] text-rose-500 mt-1">{errors.services}</p>
                         )}
-                      </div>
-
-                      {/* Estimated Scope / Budget Tier */}
-                      <div>
-                        <label className="block text-xs font-mono uppercase tracking-wider text-muted-foreground mb-2">
-                          Estimated Budget Tier
-                        </label>
-                        <div className="grid grid-cols-2 sm:grid-cols-4 gap-2">
-                          {budgetTiers.map((b) => (
-                            <button
-                              key={b.id}
-                              type="button"
-                              onClick={() => setFormData((p) => ({ ...p, budget: b.id }))}
-                              className={`py-2 px-2 rounded-xl text-[11px] font-mono text-center border transition-all ${
-                                formData.budget === b.id
-                                  ? "bg-indigo-500/10 text-indigo-600 dark:text-indigo-400 border-indigo-500 font-bold"
-                                  : "bg-slate-50 dark:bg-white/5 text-muted-foreground border-slate-200 dark:border-white/10 hover:text-foreground"
-                              }`}
-                            >
-                              {b.label}
-                            </button>
-                          ))}
-                        </div>
-                      </div>
-
-                      {/* Implementation Timeline */}
-                      <div>
-                        <label className="block text-xs font-mono uppercase tracking-wider text-muted-foreground mb-2">
-                          Target Implementation Timeline
-                        </label>
-                        <div className="grid grid-cols-2 sm:grid-cols-4 gap-2">
-                          {timelineOptions.map((t) => (
-                            <button
-                              key={t.id}
-                              type="button"
-                              onClick={() => setFormData((p) => ({ ...p, timeline: t.id }))}
-                              className={`py-2 px-2 rounded-xl text-[11px] font-mono text-center border transition-all ${
-                                formData.timeline === t.id
-                                  ? "bg-cyan-500/10 text-cyan-600 dark:text-cyan-400 border-cyan-500 font-bold"
-                                  : "bg-slate-50 dark:bg-white/5 text-muted-foreground border-slate-200 dark:border-white/10 hover:text-foreground"
-                              }`}
-                            >
-                              {t.label}
-                            </button>
-                          ))}
-                        </div>
                       </div>
                     </div>
                   )}
@@ -837,7 +731,7 @@ export const Contact: React.FC<ContactProps> = ({ selectedService = "" }) => {
                             className="mt-1 w-4 h-4 rounded text-indigo-600 focus:ring-indigo-500 border-slate-300 dark:border-white/20"
                           />
                           <span className="text-xs text-muted-foreground leading-relaxed">
-                            I consent to having an IncarnetiX systems architect review this information and contact me regarding our business automation architecture under NDA.
+                            I consent to having the IncarnetiX team review this information and contact me regarding my inquiry.
                           </span>
                         </label>
                         {errors.consent && (
@@ -865,32 +759,34 @@ export const Contact: React.FC<ContactProps> = ({ selectedService = "" }) => {
                     )}
 
                     {currentStep < 3 ? (
-                      <button
+                      <CircularFillButton
                         type="button"
+                        variant="primary"
                         onClick={handleNextStep}
-                        className="inline-flex items-center gap-2 px-6 py-3 rounded-xl text-xs sm:text-sm font-semibold text-white bg-indigo-600 hover:bg-indigo-500 shadow-sm transition-all duration-200"
+                        className="px-6 py-3 text-xs sm:text-sm font-semibold"
                       >
                         <span>Continue</span>
                         <ArrowRight className="w-4 h-4" />
-                      </button>
+                      </CircularFillButton>
                     ) : (
-                      <button
+                      <CircularFillButton
                         type="submit"
+                        variant="primary"
                         disabled={isSubmitting}
-                        className="inline-flex items-center gap-2 px-6 py-3 rounded-xl text-xs sm:text-sm font-semibold text-white bg-gradient-to-r from-indigo-600 via-indigo-500 to-cyan-500 hover:from-indigo-500 hover:to-cyan-400 shadow-glow disabled:opacity-60 transition-all duration-200"
+                        className="px-6 py-3 text-xs sm:text-sm font-semibold disabled:opacity-60"
                       >
                         {isSubmitting ? (
                           <>
                             <div className="w-4 h-4 border-2 border-white/30 border-t-white rounded-full animate-spin" />
-                            <span>Encrypting & Dispatching...</span>
+                            <span>Sending Request...</span>
                           </>
                         ) : (
                           <>
                             <Send className="w-4 h-4" />
-                            <span>Transmit Consultation Request</span>
+                            <span>Send Consultation Request</span>
                           </>
                         )}
-                      </button>
+                      </CircularFillButton>
                     )}
                   </div>
                 </form>

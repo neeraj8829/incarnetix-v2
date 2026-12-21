@@ -16,52 +16,52 @@ const steps: ProcessStep[] = [
     number: "01",
     title: "Discover & Map",
     duration: "Week 1",
-    eyebrow: "Diagnostic Phase",
+    eyebrow: "Discovery Phase",
     icon: Search,
-    description: "We conduct an in-depth audit of your current operational silos, data handoffs, and software subscriptions to isolate bottlenecks and compute automation ROI.",
+    description: "We review how your team currently works, where data is entered manually, and which tools you already use to find the fastest ways to save time.",
     deliverables: [
-      "Operational workflow blueprint",
-      "Software stack & API audit",
-      "Automation roadmap & milestone schedule",
+      "Clear workflow overview",
+      "Review of your current software tools",
+      "Step-by-step automation plan",
     ],
   },
   {
     number: "02",
-    title: "Design & Architect",
+    title: "Design & Plan",
     duration: "Week 2 - 3",
-    eyebrow: "Engineering Blueprint",
+    eyebrow: "Planning Phase",
     icon: Compass,
-    description: "Our systems architects formulate unified schemas, database synchronization models, security compliance protocols, and zero-downtime rollback strategies.",
+    description: "We map out how your tools will share information, set up team permissions, and prepare a safe transition plan so nothing gets lost.",
     deliverables: [
-      "Unified system architecture diagram",
-      "API data contract specifications",
-      "Security & access governance policies",
+      "Connected workflow blueprint",
+      "Tool-to-tool connection plan",
+      "Data safety & backup plan",
     ],
   },
   {
     number: "03",
-    title: "Build & Integrate",
+    title: "Build & Connect",
     duration: "Week 3 - 6",
-    eyebrow: "Rapid Deployment",
+    eyebrow: "Implementation",
     icon: Cpu,
-    description: "We configure sandbox environments, build custom webhooks, train autonomous AI agents, and run rigorous edge-case load tests against real transaction data.",
+    description: "We connect your software, set up your automations and AI assistants, and test everything in a safe preview environment using real scenarios.",
     deliverables: [
-      "Production-grade integration pipelines",
-      "Custom AI agents & automations",
-      "Comprehensive sandbox stress-testing",
+      "Connected tools & automated workflows",
+      "Tailored AI assistants & routing",
+      "Thorough pre-launch testing",
     ],
   },
   {
     number: "04",
-    title: "Adopt & Optimize",
-    duration: "Continuous",
-    eyebrow: "Full Empowerment",
+    title: "Adopt & Support",
+    duration: "Ongoing",
+    eyebrow: "Team Empowerment",
     icon: CheckCircle2,
-    description: "We lead interactive team training, publish customized role playbooks, oversee the live cutover, and deliver 24/7 continuous monitoring and iteration.",
+    description: "We run hands-on training for your team, provide simple guides for daily tasks, manage the go-live smoothly, and stay on hand for ongoing support.",
     deliverables: [
-      "Team SOPs & video training repository",
-      "Zero-downtime live cutover management",
-      "24/7 SLA monitoring & ongoing improvements",
+      "Team guides & hands-on training",
+      "Smooth, guided go-live",
+      "Ongoing support & improvements",
     ],
   },
 ];
@@ -91,20 +91,19 @@ export const Process: React.FC = () => {
     <section
       id="process"
       ref={containerRef}
-      className="py-20 lg:py-32 section-alt relative overflow-hidden border-t border-slate-200 dark:border-white/10"
+      className="py-14 lg:py-20 section-alt relative overflow-hidden border-t border-slate-200 dark:border-white/10"
     >
       <div className="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8">
         {/* Section Heading */}
-        <div className="text-center max-w-3xl mx-auto mb-16 sm:mb-20">
+        <div className="text-center max-w-3xl mx-auto mb-10 sm:mb-12">
           <div className="eyebrow mb-3 justify-center">
             <span>Methodology</span>
           </div>
           <h2 className="text-foreground tracking-tight">
-            How We Work: <br />
-            <span className="text-gradient-indigo">From Chaos to Continuous Automation</span>
+            How We Work: From Chaos to Continuous Automation
           </h2>
           <p className="text-base sm:text-lg text-muted-foreground mt-4 leading-relaxed">
-            A structured, engineering-first delivery framework guaranteeing zero operational disruption, strict data security, and high team adoption.
+            A clear, step-by-step delivery process designed to keep your daily work running smoothly and help your team adopt new tools with confidence.
           </p>
         </div>
 
@@ -155,7 +154,7 @@ export const Process: React.FC = () => {
                     </div>
 
                     <div className="mt-6 text-xs font-mono text-indigo-600 dark:text-indigo-400 font-semibold hidden lg:block">
-                      Phase {idx + 1} of 4 · Guaranteed SLA
+                      Step {idx + 1} of 4
                     </div>
                   </div>
 

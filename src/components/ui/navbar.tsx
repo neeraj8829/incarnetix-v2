@@ -5,18 +5,18 @@ import { ThemeToggle } from "@/components/theme-toggle";
 import { CircularMobileMenu } from "@/components/ui/circular-mobile-menu";
 import { CircularFillButton } from "@/components/ui/circular-button";
 import { smoothScrollTo } from "@/lib/scroll-utils";
-import logo from "@/assets/logo.png";
+import navbarLogo from "@/assets/navbar-logo.jpg";
 
 const servicesList = [
-  { title: "Business Automation", desc: "End-to-end intelligent workflows" },
-  { title: "Process Automation", desc: "Eliminate repetitive manual bottlenecks" },
-  { title: "Digital Transformation", desc: "Modernize infrastructure and tooling" },
-  { title: "Custom Software Development", desc: "Purpose-built enterprise solutions" },
-  { title: "AI Tools Integration", desc: "LLMs, predictive agents & bots" },
-  { title: "Software Implementation", desc: "Fast, calibrated deployment" },
-  { title: "Software Migration", desc: "Zero downtime data & stack shifts" },
-  { title: "Software Training", desc: "Team upskilling & process adoption" },
-  { title: "Software Support", desc: "24/7 mission-critical uptime care" },
+  { title: "Business Automation", desc: "Connect sales, billing & customer tools" },
+  { title: "Process Automation", desc: "Automate reminders, approvals & updates" },
+  { title: "Digital Transformation", desc: "Move spreadsheets into shared tools" },
+  { title: "Custom Software Development", desc: "Software built around how you work" },
+  { title: "AI Tools Integration", desc: "Smart assistants for support & docs" },
+  { title: "Software Implementation", desc: "Set up and connect your new tools" },
+  { title: "Software Migration", desc: "Move records safely to a new system" },
+  { title: "Software Training", desc: "Hands-on sessions for your team" },
+  { title: "Software Support", desc: "Ongoing help & daily maintenance" },
 ];
 
 export const Navbar: React.FC = () => {
@@ -41,7 +41,7 @@ export const Navbar: React.FC = () => {
       }
 
       if (isHome) {
-        const sections = ["home", "services", "integrations", "process", "why-us", "careers", "faq", "contact"];
+        const sections = ["home", "about", "services", "integrations", "process", "why-us", "careers", "faq", "contact"];
         for (const sectionId of sections) {
           const el = document.getElementById(sectionId);
           if (el) {
@@ -93,24 +93,14 @@ export const Navbar: React.FC = () => {
             {/* Logo */}
             <Link
               to="/"
-              className="flex items-center gap-3 group focus:outline-none focus-visible:ring-2 focus-visible:ring-indigo-500 rounded-lg p-1"
+              className="flex items-center group focus:outline-none focus-visible:ring-2 focus-visible:ring-indigo-500 rounded-lg p-1"
             >
-              <div className="relative w-10 h-10 rounded-xl overflow-hidden border border-slate-200 dark:border-white/10 bg-slate-100 dark:bg-slate-900/50 flex items-center justify-center group-hover:border-indigo-500/50 transition-colors shadow-sm">
+              <div className="rounded-xl bg-white px-2.5 py-1 border border-slate-200/80 dark:border-white/10 shadow-sm group-hover:border-indigo-500/40 transition-colors">
                 <img
-                  src={logo}
-                  alt="IncarnetiX Tech Logo"
-                  className="w-8 h-8 object-contain transition-transform duration-300 group-hover:scale-105"
-                  width="32"
-                  height="32"
+                  src={navbarLogo}
+                  alt="IncarnetiX Tech Pvt Ltd. Logo"
+                  className="h-9 sm:h-10 w-auto object-contain transition-transform duration-300 group-hover:scale-[1.02]"
                 />
-              </div>
-              <div className="flex flex-col">
-                <span className="font-heading font-bold text-lg sm:text-xl tracking-tight text-foreground flex items-center gap-1.5">
-                  IncarnetiX <span className="text-gradient-indigo">Tech</span>
-                </span>
-                <span className="text-[10px] font-mono tracking-wider text-muted-foreground uppercase -mt-1 hidden sm:block">
-                  Business Automation
-                </span>
               </div>
             </Link>
 
@@ -126,6 +116,18 @@ export const Navbar: React.FC = () => {
                 }`}
               >
                 Home
+              </button>
+
+              <button
+                type="button"
+                onClick={() => scrollToSection("about")}
+                className={`px-3 py-2 text-sm font-medium rounded-lg transition-colors ${
+                  activeSection === "about" && isHome
+                    ? "text-indigo-600 dark:text-indigo-400 bg-indigo-500/10 font-semibold"
+                    : "text-muted-foreground hover:text-foreground hover:bg-slate-100 dark:hover:bg-white/5"
+                }`}
+              >
+                About
               </button>
 
               {/* Services Dropdown */}
@@ -171,14 +173,14 @@ export const Navbar: React.FC = () => {
                       <div className="col-span-2 pt-2 mt-1 border-t border-slate-100 dark:border-white/10 flex items-center justify-between px-2 text-xs">
                         <span className="text-muted-foreground flex items-center gap-1.5">
                           <Sparkles className="w-3.5 h-3.5 text-indigo-500 dark:text-indigo-400" />
-                          Unified Architecture
+                          All-in-One Platform
                         </span>
                         <button
                           type="button"
                           onClick={() => scrollToSection("contact")}
                           className="text-indigo-600 dark:text-indigo-400 hover:underline font-semibold flex items-center gap-1"
                         >
-                          Consult an Architect →
+                          Book a Consultation →
                         </button>
                       </div>
                     </div>
@@ -305,6 +307,7 @@ export const Navbar: React.FC = () => {
         origin={hamburgerCoords}
         items={[
           { name: "Home", id: "home" },
+          { name: "About", id: "about" },
           { name: "Services", id: "services" },
           { name: "Solutions", id: "integrations" },
           { name: "How We Work", id: "process" },

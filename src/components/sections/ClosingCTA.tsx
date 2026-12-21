@@ -1,5 +1,5 @@
 import React from "react";
-import { ArrowRight, Phone, Mail, Sparkles } from "lucide-react";
+import { ArrowRight, Phone, Mail } from "lucide-react";
 import { CircularFillButton } from "@/components/ui/circular-button";
 import { smoothScrollTo } from "@/lib/scroll-utils";
 
@@ -9,17 +9,12 @@ export const ClosingCTA: React.FC = () => {
   };
 
   return (
-    <section className="py-20 lg:py-28 relative overflow-hidden">
+    <section className="py-10 lg:py-16 relative overflow-hidden">
       {/* Background Glow */}
       <div className="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 relative">
-        <div className="relative rounded-3xl p-8 sm:p-14 lg:p-16 overflow-hidden border border-indigo-200/80 dark:border-indigo-500/30 shadow-2xl shadow-indigo-500/5 dark:shadow-none bg-gradient-to-br from-indigo-50/90 via-white to-slate-50/90 dark:from-indigo-950/95 dark:via-slate-900/95 dark:to-slate-950 text-center transition-colors">
-          {/* Subtle aurora blob inside */}
-          <div className="absolute top-0 left-1/2 -translate-x-1/2 w-96 h-96 bg-indigo-500/10 dark:bg-indigo-500/20 rounded-full blur-3xl pointer-events-none" />
-          <div className="absolute bottom-0 right-10 w-72 h-72 bg-cyan-500/10 dark:bg-cyan-500/15 rounded-full blur-3xl pointer-events-none" />
-
+        <div className="relative rounded-3xl p-8 sm:p-12 lg:p-14 overflow-hidden border border-indigo-200/80 dark:border-indigo-500/30 shadow-2xl shadow-indigo-500/5 dark:shadow-none bg-gradient-to-br from-indigo-50/90 via-white to-slate-50/90 dark:from-indigo-950/95 dark:via-slate-900/95 dark:to-slate-950 text-center transition-colors">
           {/* Eyebrow */}
-          <div className="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full border border-indigo-200 dark:border-indigo-400/30 bg-indigo-100/60 dark:bg-indigo-500/15 text-indigo-700 dark:text-indigo-300 text-xs font-mono uppercase tracking-wider mb-6">
-            <Sparkles className="w-3.5 h-3.5 text-indigo-600 dark:text-cyan-400" />
+          <div className="eyebrow mb-4 justify-center">
             <span>Transform Your Operations Today</span>
           </div>
 
@@ -42,17 +37,20 @@ export const ClosingCTA: React.FC = () => {
               onClick={scrollToContact}
               className="w-full sm:w-auto px-8 py-4 text-base"
             >
-              <span>Schedule Architecture Consultation</span>
+              <span>Schedule a Free Consultation</span>
               <ArrowRight className="w-4 h-4" />
             </CircularFillButton>
 
-            <a
-              href="tel:+919773880816"
-              className="w-full sm:w-auto inline-flex items-center justify-center gap-2 px-6 py-4 rounded-full text-base font-medium text-slate-800 dark:text-white bg-white hover:bg-slate-50 dark:bg-white/10 dark:hover:bg-white/15 transition-all border border-slate-200 dark:border-white/20 shadow-sm"
-            >
-              <Phone className="w-4 h-4 text-emerald-600 dark:text-emerald-400" />
-              <span>+91-9773880816</span>
-            </a>
+            <div className="w-full sm:w-auto inline-flex items-center justify-center gap-2 px-6 py-4 rounded-full text-base font-medium text-slate-800 dark:text-white bg-white hover:bg-slate-50 dark:bg-white/10 dark:hover:bg-white/15 transition-all border border-slate-200 dark:border-white/20 shadow-sm">
+              <Phone className="w-4 h-4 text-emerald-600 dark:text-emerald-400 shrink-0" />
+              <a href="tel:01140536509" className="hover:underline">
+                011-40536509
+              </a>
+              <span className="text-slate-400">|</span>
+              <a href="tel:+919773880816" className="hover:underline">
+                +91-9773880816
+              </a>
+            </div>
           </div>
 
           <div className="flex items-center justify-center gap-6 text-xs text-slate-500 dark:text-slate-400 font-mono">

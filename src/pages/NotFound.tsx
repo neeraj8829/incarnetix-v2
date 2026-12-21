@@ -3,8 +3,15 @@ import { Link } from "react-router-dom";
 import { Home, AlertTriangle } from "lucide-react";
 import Navbar from "@/components/ui/navbar";
 import Footer from "@/components/sections/Footer";
+import { useSeo } from "@/hooks/use-seo";
 
 export const NotFound: React.FC = () => {
+  useSeo({
+    title: "Page Not Found | IncarnetiX Tech Pvt. Ltd.",
+    description: "The requested page could not be found on IncarnetiX Tech.",
+    canonicalPath: "/404",
+    robots: "noindex, follow",
+  });
   return (
     <div className="min-h-screen bg-background text-foreground flex flex-col justify-between selection:bg-indigo-500 selection:text-white">
       <Navbar />

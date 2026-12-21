@@ -84,15 +84,15 @@ const integrations: IntegrationItem[] = [
   },
   {
     title: "Wazzup24",
-    category: "Messaging API",
-    description: "Unified WhatsApp & Telegram integration directly into CRM pipelines",
+    category: "WhatsApp & Messaging",
+    description: "Connect WhatsApp and Telegram messages directly to your sales pipeline",
     icon: wazzup24Icon,
     link: "https://wazzup24.com/",
   },
   {
     title: "MyOperator",
-    category: "Cloud Telephony",
-    description: "Virtual numbers, IVR routing, automated call logs & SMS bots",
+    category: "Cloud Calling & IVR",
+    description: "Virtual numbers, smart call routing, automated call logs & SMS updates",
     icon: myOperatorIcon,
     link: "https://myoperator.com/",
   },
@@ -151,16 +151,15 @@ export const IntegrationsMarquee: React.FC = () => {
   const row2 = integrations.slice(8);
 
   return (
-    <section id="integrations" className="py-20 lg:py-28 relative overflow-hidden section-alt border-b border-slate-200 dark:border-white/10">
+    <section id="integrations" className="py-14 lg:py-20 relative overflow-hidden section-alt border-b border-slate-200 dark:border-white/10">
       {/* Header */}
-      <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center mb-12 sm:mb-16">
+      <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center mb-10 sm:mb-12">
         <div className="eyebrow mb-3 justify-center">
           <Cpu className="w-4 h-4 text-cyan-600 dark:text-cyan-400" />
           <span>Ecosystem & Integrations</span>
         </div>
         <h2 className="text-foreground tracking-tight">
-          Seamlessly Connected to <br />
-          <span className="text-gradient-indigo">Your Everyday Software Stack</span>
+          Seamlessly Connected to Your Everyday Software Stack
         </h2>
         <p className="text-base sm:text-lg text-muted-foreground max-w-2xl mx-auto mt-4">
           We don't force you to rip-and-replace what works. IncarnetiX connects natively into your CRM, ERP, and communications platforms to form a synchronized ecosystem.
