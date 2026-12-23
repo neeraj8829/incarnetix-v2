@@ -79,17 +79,17 @@ export const Footer: React.FC = () => {
             </p>
 
             <div className="pt-2 space-y-2 text-xs">
-              <div className="flex items-center gap-2 text-foreground/85">
+              <div className="flex items-center gap-2 text-foreground/80">
                 <MapPin className="w-3.5 h-3.5 text-indigo-600 dark:text-indigo-400 shrink-0" />
                 <span>New Delhi, India</span>
               </div>
-              <div className="flex items-center gap-2 text-foreground/85">
+              <div className="flex items-center gap-2 text-foreground/80">
                 <Mail className="w-3.5 h-3.5 text-indigo-600 dark:text-indigo-400 shrink-0" />
                 <a href="mailto:hey@incarnetix.com" className="hover:text-indigo-600 dark:hover:text-white transition-colors">
                   hey@incarnetix.com
                 </a>
               </div>
-              <div className="flex items-center gap-2 text-foreground/85">
+              <div className="flex items-center gap-2 text-foreground/80">
                 <Phone className="w-3.5 h-3.5 text-emerald-600 dark:text-emerald-400 shrink-0" />
                 <div className="flex flex-wrap items-center gap-1.5">
                   <a href="tel:01140536509" className="hover:text-indigo-600 dark:hover:text-white transition-colors">

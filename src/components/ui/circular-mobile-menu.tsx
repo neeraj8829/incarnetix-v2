@@ -1,7 +1,7 @@
 import React, { useEffect, useRef } from "react";
 import { motion, AnimatePresence } from "framer-motion";
 import { X, ArrowRight } from "lucide-react";
-import logo from "@/assets/logo.png";
+import navbarIcon from "@/assets/navbar-icon.png";
 import { isReducedMotion, MOTION_CONFIG } from "@/lib/motion-config";
 
 interface NavItem {
@@ -93,12 +93,12 @@ export const CircularMobileMenu: React.FC<CircularMobileMenuProps> = ({
             duration: 0.45,
             ease: MOTION_CONFIG.easings.easeOut,
           }}
-          className="fixed inset-0 z-50 flex flex-col justify-between bg-white/95 dark:bg-slate-950/98 backdrop-blur-2xl p-6 lg:hidden text-foreground overflow-y-auto"
+          className="fixed inset-0 z-50 flex flex-col justify-between bg-white/95 dark:bg-slate-950/95 backdrop-blur-2xl p-6 lg:hidden text-foreground overflow-y-auto"
         >
           {/* Header */}
           <div className="flex items-center justify-between pb-6 border-b border-slate-200 dark:border-white/10">
             <div className="flex items-center gap-3">
-              <img src={logo} alt="IncarnetiX Tech" className="w-8 h-8 object-contain" />
+              <img src={navbarIcon} alt="IncarnetiX Tech" className="w-8 h-8 object-contain" />
               <span className="font-heading font-bold text-lg text-foreground">IncarnetiX</span>
             </div>
             <button
@@ -143,7 +143,7 @@ export const CircularMobileMenu: React.FC<CircularMobileMenuProps> = ({
             <button
               type="button"
               onClick={() => onSelect("contact")}
-              className="w-full py-4 px-6 rounded-full text-center text-sm font-semibold text-white bg-gradient-to-r from-indigo-600 via-indigo-500 to-cyan-500 shadow-glow"
+              className="w-full py-4 px-6 rounded-full text-center text-sm font-semibold text-white bg-gradient-to-r from-cyan-500 via-indigo-600 to-fuchsia-600 shadow-glow"
             >
               Book Consultation
             </button>
