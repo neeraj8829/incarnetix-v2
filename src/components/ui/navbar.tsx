@@ -60,11 +60,21 @@ export const Navbar: React.FC = () => {
   }, [isHome]);
 
   const scrollToSection = (id: string) => {
+    const wasMobileOpen = isMobileMenuOpen;
     setIsMobileMenuOpen(false);
     setIsServicesOpen(false);
 
     if (!isHome) {
       window.location.href = `/#${id}`;
+      return;
+    }
+
+    if (wasMobileOpen) {
+      document.body.style.overflow = "";
+      window.__lenis?.start();
+      setTimeout(() => {
+        smoothScrollTo(id, 80, 1.35);
+      }, 60);
       return;
     }
 
