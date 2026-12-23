@@ -5,7 +5,7 @@ import { ThemeToggle } from "@/components/theme-toggle";
 import { CircularMobileMenu } from "@/components/ui/circular-mobile-menu";
 import { CircularFillButton } from "@/components/ui/circular-button";
 import { smoothScrollTo } from "@/lib/scroll-utils";
-import navbarLogo from "@/assets/navbar-logo.jpg";
+import navbarIcon from "@/assets/navbar-icon.png";
 
 const servicesList = [
   { title: "Business Automation", desc: "Connect sales, billing & customer tools" },
@@ -93,14 +93,20 @@ export const Navbar: React.FC = () => {
             {/* Logo */}
             <Link
               to="/"
-              className="flex items-center group focus:outline-none focus-visible:ring-2 focus-visible:ring-indigo-500 rounded-lg p-1"
+              className="flex items-center gap-3 group focus:outline-none focus-visible:ring-2 focus-visible:ring-indigo-500 rounded-lg p-1"
             >
-              <div className="rounded-xl bg-white px-2.5 py-1 border border-slate-200/80 dark:border-white/10 shadow-sm group-hover:border-indigo-500/40 transition-colors">
-                <img
-                  src={navbarLogo}
-                  alt="IncarnetiX Tech Pvt Ltd. Logo"
-                  className="h-9 sm:h-10 w-auto object-contain transition-transform duration-300 group-hover:scale-[1.02]"
-                />
+              <img
+                src={navbarIcon}
+                alt="IncarnetiX Tech Pvt Ltd. Icon"
+                className="h-11 w-11 sm:h-12 sm:w-12 object-contain transition-transform duration-300 group-hover:scale-105 shrink-0"
+              />
+              <div className="flex flex-col leading-none">
+                <span className="font-heading font-extrabold text-base sm:text-lg tracking-[0.08em] text-foreground uppercase">
+                  INCARNETIX
+                </span>
+                <span className="text-[10px] sm:text-[11px] font-heading font-semibold tracking-[0.18em] text-muted-foreground uppercase mt-0.5">
+                  TECH PVT LTD.
+                </span>
               </div>
             </Link>
 

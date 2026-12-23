@@ -1,22 +1,25 @@
 import React from "react";
-import { Building2, Globe2, Layers } from "lucide-react";
+import { Award, Globe2, Layers } from "lucide-react";
 import { Card } from "@/components/ui/card-system";
 
 const highlights = [
   {
-    icon: Building2,
-    title: "Based in New Delhi, India",
-    description: "Working closely with founders, operations leads, and growing teams.",
-  },
-  {
-    icon: Globe2,
-    title: "India & Global Clients",
-    description: "Supporting businesses across India and international markets.",
+    icon: Award,
+    title: "25+ Years of Combined Legacy",
+    description:
+      "Led by seasoned software professionals and industry veterans with deep experience in business systems.",
   },
   {
     icon: Layers,
     title: "One Connected Ecosystem",
-    description: "Bringing sales, billing, HR, and support tools onto a single track.",
+    description:
+      "Bringing sales, billing, HR, and support tools together so teams work from a single source of truth.",
+  },
+  {
+    icon: Globe2,
+    title: "New Delhi to Global Markets",
+    description:
+      "Headquartered in New Delhi, India, partnering with growing businesses across India and internationally.",
   },
 ];
 
@@ -32,18 +35,18 @@ export const About: React.FC = () => {
             </div>
 
             <h2 className="text-foreground tracking-tight">
-              Simplifying How Businesses Operate
+              Built by Industry Veterans to Simplify How Businesses Operate
             </h2>
 
             <p className="text-base sm:text-lg text-muted-foreground leading-relaxed">
-              Founded with the goal of simplifying business operations, we understand the challenges companies face in managing multiple software solutions for different departments. That&apos;s why we built an ecosystem where everything is seamlessly connected—eliminating inefficiencies and enabling businesses to scale effortlessly. Our New Delhi-based team serves clients across India and internationally.
+              Backed by over 25 years of combined industry experience, IncarnetiX Tech brings together seasoned software professionals and operations specialists who know firsthand how disconnected tools slow companies down. We build unified systems where your everyday software works seamlessly together—helping teams eliminate manual work and scale with confidence.
             </p>
 
             <Card variant="spotlight" className="p-6 sm:p-8 bg-white/95 dark:bg-slate-900/90">
               <blockquote className="text-lg sm:text-xl font-semibold font-heading text-foreground leading-relaxed">
-                &ldquo;From startups to enterprises, we empower organizations to{" "}
+                &ldquo;From fast-growing startups to established enterprises, we combine decades of hands-on software expertise to help organizations{" "}
                 <span className="text-gradient-indigo">automate, optimize, and grow</span>
-                —all from a single, intelligent platform.&rdquo;
+                —all from one connected platform.&rdquo;
               </blockquote>
             </Card>
           </div>
