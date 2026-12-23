@@ -27,12 +27,13 @@ export const CircularMobileMenu: React.FC<CircularMobileMenuProps> = ({
   const menuRef = useRef<HTMLDivElement>(null);
   const reducedMotion = isReducedMotion();
 
-  // Lock body scroll while open & trap focus
+  // Lock body scroll & pause Lenis while open + trap focus
   useEffect(() => {
     if (!isOpen) return;
 
     const previousOverflow = document.body.style.overflow;
     document.body.style.overflow = "hidden";
+    window.__lenis?.stop();
 
     const handleKeyDown = (e: KeyboardEvent) => {
       if (e.key === "Escape") {
@@ -59,12 +60,10 @@ export const CircularMobileMenu: React.FC<CircularMobileMenuProps> = ({
     window.addEventListener("keydown", handleKeyDown);
     return () => {
       document.body.style.overflow = previousOverflow;
+      window.__lenis?.start();
       window.removeEventListener("keydown", handleKeyDown);
     };
   }, [isOpen, onClose]);
-
-  const originX = origin.x || (typeof window !== "undefined" ? window.innerWidth - 40 : 320);
-  const originY = origin.y || 32;
 
   return (
     <AnimatePresence>
@@ -74,26 +73,14 @@ export const CircularMobileMenu: React.FC<CircularMobileMenuProps> = ({
           role="dialog"
           aria-modal="true"
           aria-label="Mobile Navigation"
-          initial={
-            reducedMotion
-              ? { opacity: 0 }
-              : { clipPath: `circle(0px at ${originX}px ${originY}px)`, opacity: 0.95 }
-          }
-          animate={
-            reducedMotion
-              ? { opacity: 1 }
-              : { clipPath: `circle(150% at ${originX}px ${originY}px)`, opacity: 1 }
-          }
-          exit={
-            reducedMotion
-              ? { opacity: 0 }
-              : { clipPath: `circle(0px at ${originX}px ${originY}px)`, opacity: 0.95 }
-          }
+          initial={reducedMotion ? { opacity: 0 } : { opacity: 0, y: -12 }}
+          animate={{ opacity: 1, y: 0 }}
+          exit={reducedMotion ? { opacity: 0 } : { opacity: 0, y: -12 }}
           transition={{
-            duration: 0.45,
+            duration: 0.28,
             ease: MOTION_CONFIG.easings.easeOut,
           }}
-          className="fixed inset-0 z-50 flex flex-col justify-between bg-white/95 dark:bg-slate-950/95 backdrop-blur-2xl p-6 lg:hidden text-foreground overflow-y-auto"
+          className="fixed inset-0 z-50 flex flex-col justify-between bg-white dark:bg-slate-950 p-6 lg:hidden text-foreground overflow-y-auto transform-gpu"
         >
           {/* Header */}
           <div className="flex items-center justify-between pb-6 border-b border-slate-200 dark:border-white/10">
