@@ -130,25 +130,30 @@ export const Process: React.FC = () => {
               >
                 <div className="grid grid-cols-1 lg:grid-cols-12 gap-5 lg:gap-8 items-center">
                   {/* Left Column: Number and Icon */}
-                  <div className="lg:col-span-4 flex flex-col justify-between h-full border-b lg:border-b-0 lg:border-r border-slate-100 dark:border-white/10 pb-6 lg:pb-0 lg:pr-8">
+                  <div className="lg:col-span-4 flex flex-col justify-between h-full border-b lg:border-b-0 lg:border-r border-slate-100 dark:border-white/10 pb-5 lg:pb-0 lg:pr-8">
                     <div>
-                      <div className="flex items-center justify-between mb-4">
-                        <span className="font-heading font-extrabold text-4xl sm:text-5xl text-gradient-indigo">
-                          {step.number}
-                        </span>
-                        <span className="text-xs font-mono text-cyan-600 dark:text-cyan-400 px-3 py-1 rounded-full bg-cyan-500/10 border border-cyan-500/20 font-semibold">
+                      <div className="flex items-center justify-between gap-3 mb-3 lg:mb-4">
+                        <div className="flex items-center gap-3">
+                          <div className="w-11 h-11 rounded-xl bg-indigo-500/10 border border-indigo-500/20 text-indigo-600 dark:text-indigo-400 flex items-center justify-center shadow-sm lg:hidden shrink-0">
+                            <Icon className="w-5 h-5" />
+                          </div>
+                          <span className="font-heading font-extrabold text-3xl sm:text-4xl lg:text-5xl text-gradient-indigo leading-none">
+                            {step.number}
+                          </span>
+                        </div>
+                        <span className="text-xs font-mono text-cyan-600 dark:text-cyan-400 px-3 py-1 rounded-full bg-cyan-500/10 border border-cyan-500/20 font-semibold shrink-0">
                           {step.duration}
                         </span>
                       </div>
 
-                      <div className="w-14 h-14 rounded-2xl bg-indigo-500/10 border border-indigo-500/20 text-indigo-600 dark:text-indigo-400 flex items-center justify-center mb-4 shadow-sm">
+                      <div className="hidden lg:flex w-14 h-14 rounded-2xl bg-indigo-500/10 border border-indigo-500/20 text-indigo-600 dark:text-indigo-400 items-center justify-center mb-4 shadow-sm">
                         <Icon className="w-7 h-7" />
                       </div>
 
                       <div className="text-xs font-mono uppercase tracking-widest text-muted-foreground">
                         {step.eyebrow}
                       </div>
-                      <h3 className="text-2xl font-bold font-heading text-foreground mt-1">
+                      <h3 className="text-xl sm:text-2xl font-bold font-heading text-foreground mt-1">
                         {step.title}
                       </h3>
                     </div>
