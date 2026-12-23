@@ -120,21 +120,21 @@ export const Index: React.FC = () => {
         href="https://wa.me/919773880816"
         target="_blank"
         rel="noopener noreferrer"
-        className="fixed bottom-6 right-6 z-40 w-14 h-14 bg-emerald-500 hover:bg-emerald-600 text-white rounded-full flex items-center justify-center shadow-lg hover:shadow-glow transition-all duration-300 hover:scale-110 active:scale-95 border-2 border-white/20"
+        className="fixed bottom-4 right-4 sm:bottom-6 sm:right-6 z-40 w-12 h-12 sm:w-14 sm:h-14 bg-emerald-500 hover:bg-emerald-600 text-white rounded-full flex items-center justify-center shadow-lg hover:shadow-glow transition-all duration-300 hover:scale-110 active:scale-95 border-2 border-white/20"
         aria-label="Chat with IncarnetiX on WhatsApp"
         title="Chat on WhatsApp (+91-9773880816)"
       >
-        <WhatsAppIcon className="w-7 h-7" />
+        <WhatsAppIcon className="w-6 h-6 sm:w-7 sm:h-7" />
       </a>
 
       {/* Floating Action Button: Direct Phone Call (Bottom Left) */}
       <a
         href="tel:+919773880816"
-        className="fixed bottom-6 left-6 z-40 w-14 h-14 bg-gradient-to-tr from-indigo-600 to-cyan-500 hover:from-indigo-500 hover:to-cyan-400 text-white rounded-full flex items-center justify-center shadow-lg hover:shadow-glow transition-all duration-300 hover:scale-110 active:scale-95 border-2 border-white/20"
+        className="fixed bottom-4 left-4 sm:bottom-6 sm:left-6 z-40 w-12 h-12 sm:w-14 sm:h-14 bg-gradient-to-tr from-indigo-600 to-cyan-500 hover:from-indigo-500 hover:to-cyan-400 text-white rounded-full flex items-center justify-center shadow-lg hover:shadow-glow transition-all duration-300 hover:scale-110 active:scale-95 border-2 border-white/20"
         aria-label="Call IncarnetiX Tech"
         title="Call +91-9773880816"
       >
-        <Phone className="w-6 h-6" />
+        <Phone className="w-5 h-5 sm:w-6 sm:h-6" />
       </a>
 
       {/* Timed Consultation Popup */}

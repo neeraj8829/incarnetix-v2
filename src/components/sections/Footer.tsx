@@ -60,43 +60,43 @@ export const Footer: React.FC = () => {
   ];
 
   return (
-    <footer className="bg-slate-950 text-slate-400 border-t border-white/10 pt-16 pb-12 relative overflow-hidden">
+    <footer className="bg-slate-100/80 dark:bg-slate-950 text-slate-600 dark:text-slate-400 border-t border-slate-200 dark:border-white/10 pt-14 pb-24 sm:pb-12 relative overflow-hidden transition-colors">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-        <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-5 gap-10 lg:gap-8 pb-12 border-b border-white/10">
+        <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-5 gap-10 lg:gap-8 pb-12 border-b border-slate-200 dark:border-white/10">
           {/* Brand Info (2 cols) */}
-          <div className="lg:col-span-2 space-y-4">
+          <div className="sm:col-span-2 space-y-4">
             <Link to="/" className="flex items-center gap-3 group">
-              <div className="w-10 h-10 rounded-xl bg-slate-900 border border-white/10 flex items-center justify-center">
+              <div className="w-10 h-10 rounded-xl bg-white dark:bg-slate-900 border border-slate-200 dark:border-white/10 flex items-center justify-center shadow-sm">
                 <img src={logo} alt="IncarnetiX Tech Logo" className="w-8 h-8 object-contain" />
               </div>
-              <span className="font-heading font-bold text-xl text-white">
+              <span className="font-heading font-bold text-xl text-foreground">
                 IncarnetiX <span className="text-gradient-indigo">Tech</span>
               </span>
             </Link>
 
-            <p className="text-sm text-slate-400 leading-relaxed max-w-sm">
+            <p className="text-sm text-muted-foreground leading-relaxed max-w-sm">
               The incarnation of complete business automation. We connect your billing, sales, HR, and AI tools into one easy-to-run system.
             </p>
 
             <div className="pt-2 space-y-2 text-xs">
-              <div className="flex items-center gap-2 text-slate-300">
-                <MapPin className="w-3.5 h-3.5 text-indigo-400 shrink-0" />
+              <div className="flex items-center gap-2 text-foreground/85">
+                <MapPin className="w-3.5 h-3.5 text-indigo-600 dark:text-indigo-400 shrink-0" />
                 <span>New Delhi, India</span>
               </div>
-              <div className="flex items-center gap-2 text-slate-300">
-                <Mail className="w-3.5 h-3.5 text-indigo-400 shrink-0" />
-                <a href="mailto:hey@incarnetix.com" className="hover:text-white transition-colors">
+              <div className="flex items-center gap-2 text-foreground/85">
+                <Mail className="w-3.5 h-3.5 text-indigo-600 dark:text-indigo-400 shrink-0" />
+                <a href="mailto:hey@incarnetix.com" className="hover:text-indigo-600 dark:hover:text-white transition-colors">
                   hey@incarnetix.com
                 </a>
               </div>
-              <div className="flex items-center gap-2 text-slate-300">
-                <Phone className="w-3.5 h-3.5 text-emerald-400 shrink-0" />
+              <div className="flex items-center gap-2 text-foreground/85">
+                <Phone className="w-3.5 h-3.5 text-emerald-600 dark:text-emerald-400 shrink-0" />
                 <div className="flex flex-wrap items-center gap-1.5">
-                  <a href="tel:01140536509" className="hover:text-white transition-colors">
+                  <a href="tel:01140536509" className="hover:text-indigo-600 dark:hover:text-white transition-colors">
                     011-40536509
                   </a>
-                  <span className="text-slate-500">|</span>
-                  <a href="tel:+919773880816" className="hover:text-white transition-colors">
+                  <span className="text-muted-foreground">|</span>
+                  <a href="tel:+919773880816" className="hover:text-indigo-600 dark:hover:text-white transition-colors">
                     +91-9773880816
                   </a>
                 </div>
@@ -114,7 +114,7 @@ export const Footer: React.FC = () => {
                     target="_blank"
                     rel="noopener noreferrer"
                     variant="primary"
-                    className="w-10 h-10 p-0 rounded-xl bg-white/5 border-white/10 text-slate-400 hover:text-white"
+                    className="w-10 h-10 p-0 rounded-xl bg-white dark:bg-white/5 border-slate-200 dark:border-white/10 text-slate-600 dark:text-slate-400 hover:text-white shadow-sm"
                     aria-label={`Follow IncarnetiX on ${soc.name}`}
                   >
                     <Icon className="w-4 h-4" />
@@ -124,9 +124,9 @@ export const Footer: React.FC = () => {
             </div>
           </div>
 
-          {/* Column 2: 9 Services */}
+          {/* Column 2: Services */}
           <div>
-            <h4 className="font-heading font-semibold text-white text-sm uppercase tracking-wider mb-4">
+            <h4 className="font-heading font-semibold text-foreground text-sm uppercase tracking-wider mb-4">
               Services
             </h4>
             <ul className="space-y-2 text-xs">
@@ -135,7 +135,7 @@ export const Footer: React.FC = () => {
                   <button
                     type="button"
                     onClick={() => scrollToSection(item)}
-                    className="text-left hover:text-white transition-colors py-0.5"
+                    className="text-left hover:text-indigo-600 dark:hover:text-white transition-colors py-0.5"
                   >
                     {item}
                   </button>
@@ -146,7 +146,7 @@ export const Footer: React.FC = () => {
 
           {/* Column 3: Company Links */}
           <div>
-            <h4 className="font-heading font-semibold text-white text-sm uppercase tracking-wider mb-4">
+            <h4 className="font-heading font-semibold text-foreground text-sm uppercase tracking-wider mb-4">
               Company
             </h4>
             <ul className="space-y-2 text-xs">
@@ -155,7 +155,7 @@ export const Footer: React.FC = () => {
                   <button
                     type="button"
                     onClick={() => scrollToSection(item.id)}
-                    className="text-left hover:text-white transition-colors py-0.5"
+                    className="text-left hover:text-indigo-600 dark:hover:text-white transition-colors py-0.5"
                   >
                     {item.name}
                   </button>
@@ -166,41 +166,41 @@ export const Footer: React.FC = () => {
 
           {/* Column 4: Legal & Policies */}
           <div>
-            <h4 className="font-heading font-semibold text-white text-sm uppercase tracking-wider mb-4">
+            <h4 className="font-heading font-semibold text-foreground text-sm uppercase tracking-wider mb-4">
               Governance
             </h4>
             <ul className="space-y-2 text-xs">
               <li>
-                <Link to="/privacy/terms" className="hover:text-white transition-colors block py-0.5">
+                <Link to="/privacy/terms" className="hover:text-indigo-600 dark:hover:text-white transition-colors block py-0.5">
                   Terms & Conditions
                 </Link>
               </li>
               <li>
-                <Link to="/privacy/policy" className="hover:text-white transition-colors block py-0.5">
+                <Link to="/privacy/policy" className="hover:text-indigo-600 dark:hover:text-white transition-colors block py-0.5">
                   Privacy Policy
                 </Link>
               </li>
             </ul>
 
-            <div className="mt-6 p-3.5 rounded-xl bg-white/5 border border-white/10 text-[11px] text-slate-400">
-              <span className="text-white font-medium block mb-1">New Delhi, India</span>
+            <div className="mt-6 p-3.5 rounded-xl bg-white dark:bg-white/5 border border-slate-200 dark:border-white/10 text-[11px] text-muted-foreground shadow-sm dark:shadow-none">
+              <span className="text-foreground font-medium block mb-1">New Delhi, India</span>
               Serving enterprise clients across India and globally with unified business automation.
             </div>
           </div>
         </div>
 
         {/* Bottom Bar: Copyright & Back-to-Top */}
-        <div className="pt-8 flex flex-col sm:flex-row items-center justify-between gap-4 text-xs text-slate-500">
+        <div className="pt-8 flex flex-col sm:flex-row items-center justify-between gap-4 text-xs text-muted-foreground text-center sm:text-left">
           <div>
             © 2027 IncarnetiX Tech Pvt. Ltd. All rights reserved.
           </div>
 
-          <div className="flex items-center gap-6">
+          <div className="flex flex-wrap items-center justify-center gap-4 sm:gap-6">
             <span>One Platform, Complete Business Automation</span>
             <button
               type="button"
               onClick={scrollToTop}
-              className="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-lg bg-white/5 hover:bg-white/10 text-slate-300 hover:text-white border border-white/10 transition-colors"
+              className="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-lg bg-white dark:bg-white/5 hover:bg-slate-200 dark:hover:bg-white/10 text-foreground border border-slate-200 dark:border-white/10 transition-colors shadow-sm dark:shadow-none"
               aria-label="Scroll back to top of page"
             >
               <span>Back to Top</span>
@@ -214,4 +214,3 @@ export const Footer: React.FC = () => {
 };
 
 export default Footer;
-

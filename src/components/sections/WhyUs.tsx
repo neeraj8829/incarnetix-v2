@@ -181,7 +181,7 @@ export const WhyUs: React.FC = () => {
               variant="tilt"
               borderBeam
               glowColor="indigo"
-              className="p-8 sm:p-10 min-h-[460px] flex flex-col justify-between bg-white/95 dark:bg-slate-900/90"
+              className="p-6 sm:p-8 lg:p-10 min-h-0 lg:min-h-[440px] flex flex-col justify-between bg-white/95 dark:bg-slate-900/90"
             >
               <AnimatePresence mode="wait">
                 <motion.div
@@ -193,16 +193,16 @@ export const WhyUs: React.FC = () => {
                   className="flex flex-col justify-between h-full"
                 >
                   <div>
-                    <div className="flex items-center justify-between mb-6">
+                    <div className="flex flex-wrap items-start justify-between gap-3 mb-6">
                       <div className="flex items-center gap-3">
-                        <div className="p-3 rounded-2xl bg-indigo-500/10 text-indigo-600 dark:text-indigo-400 border border-indigo-500/20 shadow-sm">
-                          <ActiveIcon className="w-7 h-7" />
+                        <div className="p-2.5 sm:p-3 rounded-2xl bg-indigo-500/10 text-indigo-600 dark:text-indigo-400 border border-indigo-500/20 shadow-sm shrink-0">
+                          <ActiveIcon className="w-6 h-6 sm:w-7 sm:h-7" />
                         </div>
                         <div>
                           <span className="text-xs font-mono uppercase tracking-widest text-indigo-600 dark:text-indigo-400 font-semibold block">
                             {activeDiff.eyebrow}
                           </span>
-                          <h3 className="text-2xl font-bold font-heading text-foreground">
+                          <h3 className="text-xl sm:text-2xl font-bold font-heading text-foreground">
                             {activeDiff.title}
                           </h3>
                         </div>
@@ -228,8 +228,8 @@ export const WhyUs: React.FC = () => {
                   </div>
 
                   {/* Bottom Metrics Bar */}
-                  <div className="pt-6 border-t border-slate-200 dark:border-white/10 flex items-center justify-between">
-                    <div className="flex gap-6">
+                  <div className="pt-6 border-t border-slate-200 dark:border-white/10 flex flex-col sm:flex-row sm:items-center justify-between gap-4">
+                    <div className="flex flex-wrap gap-6">
                       {activeDiff.stats.map((s) => (
                         <div key={s.label}>
                           <div className="text-2xl font-bold font-heading text-gradient-indigo">

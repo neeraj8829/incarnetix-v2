@@ -127,7 +127,7 @@ export const Hero: React.FC = () => {
             initial={{ opacity: 0 }}
             animate={{ opacity: 1 }}
             transition={{ duration: 0.6, delay: 0.45 }}
-            className="flex flex-wrap items-center justify-center gap-6 mt-8 text-xs text-muted-foreground font-mono"
+            className="flex flex-wrap items-center justify-center gap-3 sm:gap-6 mt-7 sm:mt-8 text-xs text-muted-foreground font-mono"
           >
             <span className="flex items-center gap-1.5">
               <ShieldCheck className="w-4 h-4 text-emerald-500 dark:text-emerald-400" />
@@ -350,8 +350,8 @@ export const Hero: React.FC = () => {
               </div>
             ) : (
               /* View Mode 2: Concentric Circular Orbit System */
-              <div className="py-8 flex items-center justify-center min-h-[380px]">
-                <OrbitSystem className="my-auto scale-90 sm:scale-100" />
+              <div className="py-4 sm:py-8 flex items-center justify-center min-h-[300px] sm:min-h-[380px] overflow-hidden">
+                <OrbitSystem className="my-auto scale-[0.68] sm:scale-90 md:scale-100" />
               </div>
             )}
 

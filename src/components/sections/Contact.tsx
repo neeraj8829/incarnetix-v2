@@ -392,7 +392,7 @@ export const Contact: React.FC<ContactProps> = ({ selectedService = "" }) => {
           {/* Right Column: Multi-Step Interactive Form (7 cols) */}
           <div className="lg:col-span-7">
             <div
-              className={`rounded-3xl glass-card p-6 sm:p-10 border shadow-2xl relative bg-white/95 dark:bg-slate-900/90 transition-colors ${
+              className={`rounded-3xl glass-card p-5 sm:p-8 lg:p-10 border shadow-2xl relative bg-white/95 dark:bg-slate-900/90 transition-colors ${
                 shakeStep
                   ? "border-rose-500/60 dark:border-rose-500/50"
                   : "border-slate-200 dark:border-white/10"
@@ -457,14 +457,14 @@ export const Contact: React.FC<ContactProps> = ({ selectedService = "" }) => {
                 <form onSubmit={handleSubmit} noValidate>
                   {/* Step Progress Indicator Header */}
                   <div className="mb-8">
-                    <div className="flex items-center justify-between mb-2 text-xs">
+                    <div className="flex flex-wrap items-center justify-between gap-2 mb-2 text-xs">
                       <span className="font-mono text-muted-foreground">
                         Step {currentStep} of 3
                       </span>
                       <span className="font-heading font-semibold text-foreground">
                         {currentStep === 1 && "Identity & Organization"}
                         {currentStep === 2 && "Scope & Service Selection"}
-                        {currentStep === 3 && "Technical Details & Notes"}
+                        {currentStep === 3 && "Project Details & Notes"}
                       </span>
                     </div>
 

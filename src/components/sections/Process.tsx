@@ -126,9 +126,9 @@ export const Process: React.FC = () => {
               <div
                 key={step.number}
                 style={{ top: `${topOffset}px` }}
-                className="lg:sticky rounded-3xl glass-card border border-slate-200 dark:border-white/10 p-6 sm:p-10 shadow-2xl transition-all duration-300 bg-white/95 dark:bg-slate-950/95"
+                className="lg:sticky rounded-3xl glass-card border border-slate-200 dark:border-white/10 p-5 sm:p-8 lg:p-10 shadow-2xl transition-all duration-300 bg-white/95 dark:bg-slate-950/95"
               >
-                <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 items-center">
+                <div className="grid grid-cols-1 lg:grid-cols-12 gap-5 lg:gap-8 items-center">
                   {/* Left Column: Number and Icon */}
                   <div className="lg:col-span-4 flex flex-col justify-between h-full border-b lg:border-b-0 lg:border-r border-slate-100 dark:border-white/10 pb-6 lg:pb-0 lg:pr-8">
                     <div>
